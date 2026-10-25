@@ -1,16 +1,9 @@
-/**
- * Task 1: Async/Await API Fetch with Error Handling
- * 
- * Implements an async function that fetches user data from an API.
- * - On success: returns a valid user object.
- * - On failure: catches the error and returns an error details object.
- */
 
 /**
  * Fetches user data by user ID from an API.
  * 
- * @param {number|string} userId - The user identifier to fetch.
- * @returns {Promise<Object>} Resolves with the user object on success, or an error object on failure.
+ * @param {number|string} userId 
+ * @returns {Promise<Object>}
  */
 async function fetchUser(userId) {
     const url = `https://jsonplaceholder.typicode.com/users/${userId}`;
@@ -40,9 +33,6 @@ async function fetchUser(userId) {
     }
 }
 
-// ==========================================
-// Test Demonstrations
-// ==========================================
 async function runTests() {
     console.log("==========================================");
     console.log("TEST 1: Successful Fetch (User ID: 1)");

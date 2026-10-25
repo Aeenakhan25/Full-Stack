@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Chord Masters</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #170d18; color: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; }
+        .bg-nav { background-color: rgba(23, 13, 24, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #321d36; }
+        .card-dark { background-color: #231526; border: 1px solid #321d36; }
+        .text-gold { color: #eab308; }
+        .btn-gold { background-color: #ca8a04; color: #fff; border: none; transition: background-color 0.3s; }
+        .btn-gold:hover { background-color: #a16207; color: #fff; }
+        .input-dark { background-color: #190c1a; border: 1px solid #321d36; color: #e2e8f0; }
+        .input-dark:focus { background-color: #190c1a; color: #fff; border-color: #eab308; box-shadow: none; }
+        .input-dark::placeholder { color: #8e8e9c; }
+        .animate-fade { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg bg-nav py-3 sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center text-white fw-bolder fs-4" href="index.html">
+                <i class="bi bi-music-note-list text-gold me-2"></i>Chord Masters
+            </a>
+            <div class="ms-auto">
+                <a href="cart.html" class="text-secondary text-decoration-none hover-text-white"><i class="bi bi-arrow-left me-2"></i>Back to Cart</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5 flex-grow-1 animate-fade">
+        <div class="row justify-content-center">
+            <div class="col-lg-7">
+                <h2 class="display-6 fw-bold text-white mb-4 text-center">Secure Checkout</h2>
+                
+                <div class="card card-dark shadow-lg rounded-4 p-4 p-sm-5 mb-5">
+                    <div id="checkout-alert"></div>
+                    <h4 class="fw-bold mb-4 text-white"><i class="bi bi-truck text-secondary me-2"></i>Shipping Details</h4>
+                    <form id="checkout-form">
+                        <div class="row g-3 mb-4">
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">First Name</label>
+                                <input id="ship-fname" type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="First Name" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">Last Name</label>
+                                <input id="ship-lname" type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="Last Name" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label text-secondary">Address</label>
+                                <input id="ship-address" type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="Street Address" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">City</label>
+                                <input id="ship-city" type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="City" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">Zip Code</label>
+                                <input id="ship-zip" type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="Zip code" required>
+                            </div>
+                        </div>
+
+                        <hr class="my-5 border-secondary">
+
+                        <h4 class="fw-bold mb-4 text-white"><i class="bi bi-credit-card text-secondary me-2"></i>Payment</h4>
+                        <div class="row g-3 mb-5">
+                            <div class="col-12">
+                                <label class="form-label text-secondary">Card Number</label>
+                                <input type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="4532 •••• •••• 8892" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">Expiry (MM/YY)</label>
+                                <input type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="12/28" required>
+                            </div>
+                            <div class="col-sm-6">
+                                <label class="form-label text-secondary">CVC</label>
+                                <input type="text" class="form-control form-control-lg input-dark rounded-3" placeholder="789" required>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-4 mb-4 border border-secondary" style="background-color: #16161c;">
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="fw-medium text-secondary">Total Amount Due</span>
+                                <span id="checkout-total" class="fs-4 text-white fw-bold">$0.00</span>
+                            </div>
+                        </div>
+
+                        <button id="pay-btn" type="submit" class="btn btn-gold btn-lg w-100 py-3 rounded-pill fw-bold shadow-sm">
+                            Complete Purchase
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const API_BASE = window.location.protocol === 'file:' ? 'http://localhost:3003' : '';
+
+        async function initCheckout() {
+            try {
+                const res = await fetch(`${API_BASE}/api/cart`);
+                const data = await res.json();
+                const totalEl = document.getElementById('checkout-total');
+                const payBtn = document.getElementById('pay-btn');
+
+                if (!data.success || !data.data.length) {
+                    totalEl.textContent = '$0.00';
+                    document.getElementById('checkout-alert').innerHTML = `
+                        <div class="alert alert-warning bg-warning text-dark border-0 rounded-3 mb-4">
+                            <i class="bi bi-exclamation-triangle-fill me-2"></i>Your cart is currently empty. Please add items before checking out.
+                        </div>
+                    `;
+                    payBtn.disabled = true;
+                    return;
+                }
+
+                totalEl.textContent = '$' + parseFloat(data.grandTotal).toLocaleString('en-US', { minimumFractionDigits: 2 });
+            } catch (err) {
+                console.error(err);
+            }
+        }
+
+        document.getElementById('checkout-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const btn = document.getElementById('pay-btn');
+            const alertBox = document.getElementById('checkout-alert');
+            const originalText = btn.innerHTML;
+
+            btn.disabled = true;
+            btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Placing persistent order...';
+
+            const customer = {
+                firstName: document.getElementById('ship-fname').value.trim(),
+                lastName: document.getElementById('ship-lname').value.trim(),
+                address: document.getElementById('ship-address').value.trim(),
+                city: document.getElementById('ship-city').value.trim(),
+                zip: document.getElementById('ship-zip').value.trim()
+            };
+
+            try {
+                const res = await fetch(`${API_BASE}/api/checkout`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ customer })
+                });
+                const data = await res.json();
+
+                if (data.success) {
+                    alertBox.innerHTML = `
+                        <div class="alert alert-success bg-success text-white border-0 rounded-3 mb-4 p-4 text-center">
+                            <i class="bi bi-patch-check-fill fs-1 d-block mb-2"></i>
+                            <h4>Thank you for your order!</h4>
+                            <p class="mb-2">Order <strong>#${data.data.id}</strong> was confirmed and saved to disk.</p>
+                            <small>Total Paid: $${data.data.totalAmount.toFixed(2)} | Status: ${data.data.status}</small>
+                            <div class="mt-3">
+                                <a href="index.html" class="btn btn-light rounded-pill px-4">Back to Showroom</a>
+                            </div>
+                        </div>
+                    `;
+                    document.getElementById('checkout-form').style.display = 'none';
+                } else {
+                    alertBox.innerHTML = `<div class="alert alert-danger bg-danger text-white border-0 rounded-3 mb-4">${data.error || 'Failed to complete order.'}</div>`;
+                    btn.disabled = false;
+                    btn.innerHTML = originalText;
+                }
+            } catch (err) {
+                alertBox.innerHTML = `<div class="alert alert-danger bg-danger text-white border-0 rounded-3 mb-4">Network error: ${err.message}</div>`;
+                btn.disabled = false;
+                btn.innerHTML = originalText;
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', initCheckout);
+    </script>
+</body>
+</html>
