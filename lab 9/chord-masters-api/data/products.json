@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Acoustic",
+    "price": 850,
+    "category": "Acoustic",
+    "description": "Handcrafted spruce top acoustic guitar with warm resonance.",
+    "image": "/images/acoustic_guitar_1790777072176.jpg",
+    "inStock": true,
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "name": "Neon Stratocaster",
+    "price": 1299,
+    "category": "Electric",
+    "description": "Iconic custom electric guitar with high-output single-coil pickups.",
+    "image": "/images/electric_guitar_1790777083554.jpg",
+    "inStock": true,
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "name": "Funky P-Bass",
+    "price": 1100,
+    "category": "Bass",
+    "description": "Punchy low-end precision bass for funk and groove masters.",
+    "image": "/images/bass_guitar_1790777092364.jpg",
+    "inStock": true,
+    "stock": 5
+  },
+  {
+    "id": 4,
+    "name": "Studio Drum Kit",
+    "price": 2500,
+    "category": "Drums",
+    "description": "5-piece maple shell studio recording drum kit with hardware.",
+    "image": "/images/drum_kit_1790777105381.jpg",
+    "inStock": true,
+    "stock": 3
+  },
+  {
+    "id": 5,
+    "name": "Concert Grand Piano",
+    "price": 15000,
+    "category": "Keys",
+    "description": "Full 88-key acoustic concert grand with rich dynamic expressiveness.",
+    "image": "/images/grand_piano_1790777120685.jpg",
+    "inStock": true,
+    "stock": 2
+  },
+  {
+    "id": 6,
+    "name": "Analog Poly-Synth",
+    "price": 2100,
+    "category": "Keys & Synth",
+    "description": "Vintage-style 8-voice analog polyphonic synthesizer with onboard FX.",
+    "image": "/images/keyboard_synth_1790777134311.jpg",
+    "inStock": true,
+    "stock": 6
+  },
+  {
+    "id": 7,
+    "name": "Concert Grand Harp",
+    "price": 8200,
+    "category": "Orchestra",
+    "description": "47-string pedal acoustic harp with gold gilding and exquisite voice.",
+    "image": "/images/harp_1790777148947.jpg",
+    "inStock": true,
+    "stock": 1
+  }
+]
