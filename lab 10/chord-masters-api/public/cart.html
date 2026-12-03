@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Chord Masters</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body { background-color: #170d18; color: #f1f5f9; font-family: 'Segoe UI', system-ui, sans-serif; }
+        .bg-nav { background-color: rgba(23, 13, 24, 0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #321d36; }
+        .card-dark { background-color: #231526; border: 1px solid #321d36; }
+        .text-gold { color: #eab308; }
+        .btn-gold { background-color: #ca8a04; color: #fff; border: none; transition: background-color 0.3s; }
+        .btn-gold:hover { background-color: #a16207; color: #fff; }
+        .input-dark { background-color: #190c1a; border: 1px solid #321d36; color: #e2e8f0; text-align: center; }
+        .animate-fade { animation: fadeIn 0.5s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .table-dark-custom th, .table-dark-custom td { background-color: transparent; border-bottom: 1px solid #321d36; color: #e2e8f0; }
+    </style>
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg bg-nav py-3 sticky-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center text-white fw-bolder fs-4" href="index.html">
+                <i class="bi bi-music-note-list text-gold me-2"></i>Chord Masters
+            </a>
+                    <div class="ms-auto d-flex align-items-center gap-3">
+                <a href="index.html" class="text-secondary text-decoration-none">Keep Shopping</a>
+                <a href="cart.html" class="btn btn-gold rounded-circle p-2 position-relative d-inline-flex align-items-center justify-content-center shadow-sm" style="width: 45px; height: 45px;">
+                    <i class="bi bi-cart-fill fs-5"></i>
+                    <span id="cart-badge" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger border border-dark">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container py-5 flex-grow-1 animate-fade">
+        <h2 class="display-6 fw-bold text-white mb-4">Your Cart</h2>
+        
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card card-dark shadow-lg rounded-4 overflow-hidden mb-4">
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-dark-custom align-middle mb-0">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="py-3 ps-4 text-secondary fw-medium border-0 border-bottom border-secondary">Item</th>
+                                        <th scope="col" class="py-3 text-secondary fw-medium border-0 border-bottom border-secondary">Price</th>
+                                        <th scope="col" class="py-3 text-secondary fw-medium border-0 border-bottom border-secondary">Qty</th>
+                                        <th scope="col" class="py-3 text-secondary fw-medium border-0 border-bottom border-secondary">Total</th>
+                                        <th scope="col" class="py-3 border-0 border-bottom border-secondary"></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cart-table-body">
+                                    <tr>
+                                        <td colspan="5" class="text-center py-5 text-secondary">
+                                            <div class="spinner-border text-warning spinner-border-sm me-2"></div>Loading cart items...
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="card card-dark shadow-lg rounded-4 p-4 sticky-top" style="top: 100px;">
+                    <h4 class="fw-bold mb-4 text-white">Order Summary</h4>
+                    <div class="d-flex justify-content-between mb-3 text-secondary">
+                        <span>Subtotal</span>
+                        <span id="summary-subtotal" class="text-light">$0.00</span>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3 text-secondary">
+                        <span>Shipping</span>
+                        <span class="text-success fw-bold">FREE</span>
+                    </div>
+                    <hr class="border-secondary">
+                    <div class="d-flex justify-content-between mb-4 mt-2">
+                        <span class="fs-5 fw-bold text-white">Total</span>
+                        <span id="summary-total" class="fs-4 fw-bold text-gold">$0.00</span>
+                    </div>
+                    <a id="checkout-btn" href="checkout.html" class="btn btn-gold btn-lg w-100 rounded-pill fw-bold shadow-sm">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const API_BASE = window.location.protocol === 'file:' ? 'http://localhost:3003' : '';
+
+        async function loadCart() {
+            const tbody = document.getElementById('cart-table-body');
+            const subtotalEl = document.getElementById('summary-subtotal');
+            const totalEl = document.getElementById('summary-total');
+            const badgeEl = document.getElementById('cart-badge');
+            const checkoutBtn = document.getElementById('checkout-btn');
+
+            try {
+                const res = await fetch(`${API_BASE}/api/cart`);
+                const data = await res.json();
+
+                if (!data.success || !data.data.length) {
+                    tbody.innerHTML = `
+                        <tr>
+                            <td colspan="5" class="text-center py-5">
+                                <i class="bi bi-cart-x fs-1 text-secondary mb-3 d-block"></i>
+                                <h5 class="text-white">Your cart is empty</h5>
+                                <p class="text-secondary small mb-3">Add premium instruments from our showroom.</p>
+                                <a href="index.html" class="btn btn-outline-gold rounded-pill px-4">Browse Showroom</a>
+                            </td>
+                        </tr>
+                    `;
+                    subtotalEl.textContent = '$0.00';
+                    totalEl.textContent = '$0.00';
+                    if (badgeEl) badgeEl.textContent = '0';
+                    if (checkoutBtn) checkoutBtn.classList.add('disabled');
+                    return;
+                }
+
+                if (checkoutBtn) checkoutBtn.classList.remove('disabled');
+                if (badgeEl) badgeEl.textContent = data.itemCount;
+                const formattedTotal = '$' + parseFloat(data.grandTotal).toLocaleString('en-US', { minimumFractionDigits: 2 });
+                subtotalEl.textContent = formattedTotal;
+                totalEl.textContent = formattedTotal;
+
+                tbody.innerHTML = data.data.map(item => `
+                    <tr>
+                        <td class="py-4 ps-4">
+                            <div class="d-flex align-items-center">
+                                <img src="${item.product?.image || '/images/acoustic_guitar_1790777072176.jpg'}" 
+                                     class="rounded-3 shadow-sm object-fit-cover me-3 border border-secondary" 
+                                     style="width: 80px; height: 80px;" 
+                                     alt="${item.product?.name || 'Instrument'}"
+                                     onerror="this.src='/images/acoustic_guitar_1790777072176.jpg'">
+                                <div>
+                                    <h6 class="mb-1 fw-bold text-white">${item.product?.name || 'Unknown Instrument'}</h6>
+                                    <small class="text-success fw-bold"><i class="bi bi-check-circle-fill me-1"></i>In Stock</small>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="fw-bold text-light">$${parseFloat(item.product?.price || 0).toLocaleString('en-US', { minimumFractionDigits: 2 })}</td>
+                        <td>
+                            <div class="input-group input-group-sm" style="width: 110px;">
+                                <button onclick="updateQty(${item.id}, ${item.quantity - 1})" class="btn btn-outline-secondary text-white border-secondary" type="button">-</button>
+                                <input type="text" class="form-control input-dark fw-bold text-center" value="${item.quantity}" readonly>
+                                <button onclick="updateQty(${item.id}, ${item.quantity + 1})" class="btn btn-outline-secondary text-white border-secondary" type="button">+</button>
+                            </div>
+                        </td>
+                        <td class="fw-bold text-white">$${parseFloat(item.subtotal).toLocaleString('en-US', { minimumFractionDigits: 2 })}</td>
+                        <td class="text-end pe-4">
+                            <button onclick="deleteCartItem(${item.id})" class="btn btn-link text-danger fs-5 p-0 border-0" title="Remove item">
+                                <i class="bi bi-trash3"></i>
+                            </button>
+                        </td>
+                    </tr>
+                `).join('');
+
+            } catch (err) {
+                tbody.innerHTML = `<tr><td colspan="5" class="text-center py-4 text-danger">Error fetching cart: ${err.message}</td></tr>`;
+            }
+        }
+
+        async function updateQty(cartItemId, newQty) {
+            if (newQty <= 0) {
+                return deleteCartItem(cartItemId);
+            }
+            try {
+                const res = await fetch(`${API_BASE}/api/cart/${cartItemId}`, {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ quantity: newQty })
+                });
+                const data = await res.json();
+                if (data.success) {
+                    loadCart();
+                } else {
+                    alert(data.error || 'Failed to update quantity');
+                }
+            } catch (err) {
+                alert('Network error updating cart');
+            }
+        }
+
+        async function deleteCartItem(cartItemId) {
+            try {
+                const res = await fetch(`${API_BASE}/api/cart/${cartItemId}`, { method: 'DELETE' });
+                const data = await res.json();
+                if (data.success) {
+                    loadCart();
+                } else {
+                    alert(data.error || 'Failed to delete item');
+                }
+            } catch (err) {
+                alert('Network error deleting item');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', loadCart);
+    </script>
+</body>
+</html>

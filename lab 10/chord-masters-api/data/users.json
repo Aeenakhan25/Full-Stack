@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Admin User",
+    "email": "admin@chordmasters.com",
+    "password": "password123",
+    "role": "admin",
+    "createdAt": "2026-10-22T09:41:59.723Z"
+  },
+  {
+    "id": 2,
+    "name": "Jimi Hendrix",
+    "email": "musician_1792662129440@chordmasters.com",
+    "password": "FoxyLadyPassword!",
+    "role": "customer",
+    "createdAt": "2026-10-22T09:42:09.445Z"
+  },
+  {
+    "id": 3,
+    "name": "Jimi Hendrix",
+    "email": "musician_1792664845179@chordmasters.com",
+    "password": "FoxyLadyPassword!",
+    "role": "customer",
+    "createdAt": "2026-10-22T10:27:25.185Z"
+  }
+]
