@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1001,
+    "customer": {
+      "firstName": "Jimi",
+      "lastName": "Hendrix",
+      "email": "musician_1792662129440@chordmasters.com",
+      "address": "23 Brook Street, Mayfair",
+      "city": "London",
+      "zip": "W1K 4HB"
+    },
+    "items": [
+      {
+        "productId": 2,
+        "name": "Neon Stratocaster",
+        "price": 1299,
+        "quantity": 2,
+        "subtotal": 2598
+      },
+      {
+        "productId": 3,
+        "name": "Funky P-Bass",
+        "price": 1100,
+        "quantity": 2,
+        "subtotal": 2200
+      }
+    ],
+    "totalAmount": 4798,
+    "status": "Shipped",
+    "createdAt": "2026-10-22T09:42:09.523Z"
+  },
+  {
+    "id": 1002,
+    "customer": {
+      "firstName": "Jimi",
+      "lastName": "Hendrix",
+      "email": "musician_1792664845179@chordmasters.com",
+      "address": "23 Brook Street, Mayfair",
+      "city": "London",
+      "zip": "W1K 4HB"
+    },
+    "items": [
+      {
+        "productId": 2,
+        "name": "Neon Stratocaster",
+        "price": 1299,
+        "quantity": 2,
+        "subtotal": 2598
+      },
+      {
+        "productId": 3,
+        "name": "Funky P-Bass",
+        "price": 1100,
+        "quantity": 2,
+        "subtotal": 2200
+      }
+    ],
+    "totalAmount": 4798,
+    "status": "Shipped",
+    "createdAt": "2026-10-22T10:27:25.279Z"
+  }
+]
