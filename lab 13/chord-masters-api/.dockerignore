@@ -1,0 +1,9 @@
+node_modules
+dist
+.env
+.git
+*.sqlite
+*.log
+npm-debug.log*
+public/assets
+public/index.html
