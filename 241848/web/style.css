@@ -1,0 +1,179 @@
+body {
+  background: #091422;
+  color: #eaf1f6;
+  font: 15px/1.5 system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  font-size: clamp(2.8rem, 8vw, 4.8rem);
+  letter-spacing: -0.05em;
+}
+h2 {
+  font-size: 1.45rem;
+}
+h3 {
+  font-size: 1.1rem;
+}
+h4 {
+  font-size: 1rem;
+  color: #7de3d1;
+}
+
+header,
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 10px 0;
+  border-bottom: 1px solid #324457;
+  margin-bottom: 1rem;
+}
+
+nav {
+  justify-content: flex-start;
+  gap: 1.25rem;
+}
+
+a,
+small {
+  color: #7de3d1;
+  text-decoration: none;
+}
+
+a.active {
+  color: #f9ba65;
+  font-weight: 600;
+}
+
+button,
+input,
+select {
+  border: 1px solid #48617a;
+  padding: 0.42em 0.7em;
+  border-radius: 0.45em;
+  background: #14273b;
+  color: inherit;
+  margin: 0.15rem;
+  max-width: 100%;
+}
+
+button:hover:not(:disabled),
+button[aria-pressed="true"],
+.auth button,
+.btn-accent {
+  color: #091422;
+  background: #7de3d1;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid #f9ba65;
+  outline-offset: 2px;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-link-like {
+  background: transparent;
+  border: none;
+  color: #7de3d1;
+  padding: 0.15em 0.3em;
+  text-decoration: underline;
+}
+
+label {
+  margin: 0.35rem 0;
+  display: block;
+}
+
+.auth {
+  max-width: 460px;
+  margin: 8vh auto;
+}
+
+.auth input,
+.auth select,
+.auth button {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0.5rem 0;
+}
+
+text {
+  fill: #d6e4ee;
+  font: 12px system-ui, sans-serif;
+}
+
+table {
+  width: 100%;
+  font-size: 0.86rem;
+}
+
+td,
+th,
+details {
+  border-bottom: 1px solid #344758;
+  padding: 0.5rem 0.25rem;
+}
+
+.panel {
+  background: #112033;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.9rem;
+}
+
+progress {
+  width: 100%;
+  accent-color: #7de3d1;
+}
+
+[role="alert"] {
+  color: #ffbc89;
+  border: 1px solid #ffbc8955;
+}
+
+input[type="checkbox"] {
+  accent-color: #f9ba65;
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  header form {
+    width: 100%;
+    display: flex;
+  }
+  header input {
+    flex: 1;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .panel {
+    background: #ffffff;
+    border: 1px solid #cccccc;
+  }
+}

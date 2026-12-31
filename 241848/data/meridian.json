@@ -1,0 +1,11 @@
+[
+ {"action":"plan","sites":["Bannu","Dadu","Gul","Jhelum","Kaghan"]},
+ {"action":"lock"},
+ {"action":"report","station":"Bannu","kind":"MISS","revision":1},
+ {"action":"report","station":"Dadu","kind":"HIT","start":-1490,"end":10,"revision":1},
+ {"action":"report","station":"Gul","kind":"CLOUD","revision":1},
+ {"action":"report","station":"Jhelum","kind":"HIT","start":-140,"end":1340,"revision":1},
+ {"action":"report","station":"Kaghan","kind":"MISS","revision":1},
+ {"action":"report","station":"Gul","kind":"HIT","start":-1325,"end":1175,"revision":2},
+ {"action":"seal"}
+]

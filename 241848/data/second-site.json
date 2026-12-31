@@ -1,0 +1,93 @@
+{
+  "description": "Second Site Debate catalogue: Anchor and Boundary both separate H1 from {H2,H3}. Moving Boundary from Z1 to Z2 creates independent weather diversity and strictly increases the optimal network score.",
+  "sameZone": {
+    "speed": 8,
+    "budget": 6,
+    "limit": 2,
+    "stations": [
+      {
+        "id": "Anchor",
+        "x": 0,
+        "y": 3,
+        "zone": "Z1",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 15,
+        "humidity": 35,
+        "wind": 4
+      },
+      {
+        "id": "Boundary",
+        "x": 0,
+        "y": 4,
+        "zone": "Z1",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 30,
+        "humidity": 45,
+        "wind": 8
+      },
+      {
+        "id": "Backup",
+        "x": 0,
+        "y": -2,
+        "zone": "Z1",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 40,
+        "humidity": 50,
+        "wind": 10
+      }
+    ],
+    "hypotheses": [
+      { "id": "H1", "centre": -4, "radius": 6, "weight": 35 },
+      { "id": "H2", "centre": 2, "radius": 6, "weight": 40 },
+      { "id": "H3", "centre": 6, "radius": 6, "weight": 25 }
+    ]
+  },
+  "differentZone": {
+    "speed": 8,
+    "budget": 6,
+    "limit": 2,
+    "stations": [
+      {
+        "id": "Anchor",
+        "x": 0,
+        "y": 3,
+        "zone": "Z1",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 15,
+        "humidity": 35,
+        "wind": 4
+      },
+      {
+        "id": "Boundary",
+        "x": 0,
+        "y": 4,
+        "zone": "Z2",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 30,
+        "humidity": 45,
+        "wind": 8
+      },
+      {
+        "id": "Backup",
+        "x": 0,
+        "y": -2,
+        "zone": "Z1",
+        "cost": 3,
+        "clock": 0,
+        "cloud": 40,
+        "humidity": 50,
+        "wind": 10
+      }
+    ],
+    "hypotheses": [
+      { "id": "H1", "centre": -4, "radius": 6, "weight": 35 },
+      { "id": "H2", "centre": 2, "radius": 6, "weight": 40 },
+      { "id": "H3", "centre": 6, "radius": 6, "weight": 25 }
+    ]
+  }
+}

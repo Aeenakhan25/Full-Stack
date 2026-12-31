@@ -1,0 +1,183 @@
+{
+  "speed": 8,
+  "budget": 14,
+  "limit": 5,
+  "stations": [
+    {
+      "id": "Astore",
+      "x": -11,
+      "y": -17,
+      "zone": "W",
+      "cost": 2,
+      "clock": 40,
+      "cloud": 0,
+      "humidity": 65,
+      "wind": 9
+    },
+    {
+      "id": "Bannu",
+      "x": 6,
+      "y": -13,
+      "zone": "W",
+      "cost": 3,
+      "clock": -80,
+      "cloud": 4,
+      "humidity": 47,
+      "wind": 19
+    },
+    {
+      "id": "Chitral",
+      "x": 0,
+      "y": -10,
+      "zone": "C",
+      "cost": 4,
+      "clock": 160,
+      "cloud": 14,
+      "humidity": 45,
+      "wind": 10
+    },
+    {
+      "id": "Dadu",
+      "x": -6,
+      "y": -8,
+      "zone": "C",
+      "cost": 2,
+      "clock": 0,
+      "cloud": 30,
+      "humidity": 52,
+      "wind": 7
+    },
+    {
+      "id": "Eagle",
+      "x": 11,
+      "y": -5,
+      "zone": "W",
+      "cost": 5,
+      "clock": -30,
+      "cloud": 10,
+      "humidity": 50,
+      "wind": 2
+    },
+    {
+      "id": "Fateh",
+      "x": 5,
+      "y": -2,
+      "zone": "E",
+      "cost": 3,
+      "clock": 110,
+      "cloud": 38,
+      "humidity": 21,
+      "wind": 6
+    },
+    {
+      "id": "Gul",
+      "x": -1,
+      "y": 0,
+      "zone": "C",
+      "cost": 2,
+      "clock": 50,
+      "cloud": 35,
+      "humidity": 29,
+      "wind": 14
+    },
+    {
+      "id": "Haro",
+      "x": -7,
+      "y": 2,
+      "zone": "E",
+      "cost": 5,
+      "clock": -60,
+      "cloud": 63,
+      "humidity": 41,
+      "wind": 1
+    },
+    {
+      "id": "Indus",
+      "x": 10,
+      "y": 5,
+      "zone": "N",
+      "cost": 4,
+      "clock": 90,
+      "cloud": 61,
+      "humidity": 66,
+      "wind": 14
+    },
+    {
+      "id": "Jhelum",
+      "x": 4,
+      "y": 8,
+      "zone": "E",
+      "cost": 2,
+      "clock": 100,
+      "cloud": 73,
+      "humidity": 36,
+      "wind": 1
+    },
+    {
+      "id": "Kaghan",
+      "x": -2,
+      "y": 11,
+      "zone": "N",
+      "cost": 3,
+      "clock": -10,
+      "cloud": 0,
+      "humidity": 52,
+      "wind": 21
+    },
+    {
+      "id": "Loralai",
+      "x": -8,
+      "y": 15,
+      "zone": "N",
+      "cost": 2,
+      "clock": -70,
+      "cloud": 25,
+      "humidity": 62,
+      "wind": 17
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H1",
+      "centre": -7,
+      "radius": 6,
+      "weight": 12
+    },
+    {
+      "id": "H2",
+      "centre": -5,
+      "radius": 9,
+      "weight": 16
+    },
+    {
+      "id": "H3",
+      "centre": -2,
+      "radius": 7,
+      "weight": 18
+    },
+    {
+      "id": "H4",
+      "centre": 0,
+      "radius": 10,
+      "weight": 22
+    },
+    {
+      "id": "H5",
+      "centre": 2,
+      "radius": 8,
+      "weight": 14
+    },
+    {
+      "id": "H6",
+      "centre": 6,
+      "radius": 7,
+      "weight": 11
+    },
+    {
+      "id": "H7",
+      "centre": 8,
+      "radius": 6,
+      "weight": 7
+    }
+  ]
+}

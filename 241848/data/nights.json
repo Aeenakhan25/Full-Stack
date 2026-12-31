@@ -1,0 +1,11522 @@
+[
+  {
+    "night": 1,
+    "id": "Astore",
+    "cloud": 42,
+    "humidity": 71,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 1,
+    "id": "Bannu",
+    "cloud": 35,
+    "humidity": 77,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 1,
+    "id": "Chitral",
+    "cloud": 10,
+    "humidity": 89,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Dadu",
+    "cloud": 8,
+    "humidity": 42,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Eagle",
+    "cloud": 57,
+    "humidity": 77,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Fateh",
+    "cloud": 44,
+    "humidity": 27,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Gul",
+    "cloud": 30,
+    "humidity": 87,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Haro",
+    "cloud": 97,
+    "humidity": 71,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 1,
+    "id": "Indus",
+    "cloud": 27,
+    "humidity": 27,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Jhelum",
+    "cloud": 40,
+    "humidity": 15,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 1,
+    "id": "Kaghan",
+    "cloud": 23,
+    "humidity": 16,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 1,
+    "id": "Loralai",
+    "cloud": 17,
+    "humidity": 76,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Astore",
+    "cloud": 34,
+    "humidity": 54,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Bannu",
+    "cloud": 83,
+    "humidity": 51,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Chitral",
+    "cloud": 65,
+    "humidity": 54,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 2,
+    "id": "Dadu",
+    "cloud": 3,
+    "humidity": 36,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Eagle",
+    "cloud": 72,
+    "humidity": 85,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 2,
+    "id": "Fateh",
+    "cloud": 26,
+    "humidity": 16,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 2,
+    "id": "Gul",
+    "cloud": 86,
+    "humidity": 13,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Haro",
+    "cloud": 92,
+    "humidity": 20,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 2,
+    "id": "Indus",
+    "cloud": 9,
+    "humidity": 13,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Jhelum",
+    "cloud": 38,
+    "humidity": 68,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 2,
+    "id": "Kaghan",
+    "cloud": 8,
+    "humidity": 69,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 2,
+    "id": "Loralai",
+    "cloud": 44,
+    "humidity": 62,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Astore",
+    "cloud": 25,
+    "humidity": 17,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Bannu",
+    "cloud": 42,
+    "humidity": 46,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Chitral",
+    "cloud": 62,
+    "humidity": 62,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 3,
+    "id": "Dadu",
+    "cloud": 97,
+    "humidity": 13,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Eagle",
+    "cloud": 89,
+    "humidity": 13,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 3,
+    "id": "Fateh",
+    "cloud": 93,
+    "humidity": 21,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 3,
+    "id": "Gul",
+    "cloud": 14,
+    "humidity": 12,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Haro",
+    "cloud": 60,
+    "humidity": 46,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Indus",
+    "cloud": 54,
+    "humidity": 46,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 3,
+    "id": "Jhelum",
+    "cloud": 19,
+    "humidity": 55,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 3,
+    "id": "Kaghan",
+    "cloud": 74,
+    "humidity": 83,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 3,
+    "id": "Loralai",
+    "cloud": 17,
+    "humidity": 70,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Astore",
+    "cloud": 20,
+    "humidity": 22,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Bannu",
+    "cloud": 14,
+    "humidity": 81,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Chitral",
+    "cloud": 28,
+    "humidity": 20,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Dadu",
+    "cloud": 71,
+    "humidity": 17,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Eagle",
+    "cloud": 36,
+    "humidity": 50,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Fateh",
+    "cloud": 38,
+    "humidity": 42,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Gul",
+    "cloud": 23,
+    "humidity": 17,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Haro",
+    "cloud": 13,
+    "humidity": 66,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 4,
+    "id": "Indus",
+    "cloud": 45,
+    "humidity": 68,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Jhelum",
+    "cloud": 1,
+    "humidity": 70,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 4,
+    "id": "Kaghan",
+    "cloud": 69,
+    "humidity": 11,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 4,
+    "id": "Loralai",
+    "cloud": 74,
+    "humidity": 25,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Astore",
+    "cloud": 6,
+    "humidity": 91,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Bannu",
+    "cloud": 72,
+    "humidity": 90,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Chitral",
+    "cloud": 87,
+    "humidity": 32,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Dadu",
+    "cloud": 33,
+    "humidity": 42,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Eagle",
+    "cloud": 91,
+    "humidity": 70,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Fateh",
+    "cloud": 77,
+    "humidity": 56,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 5,
+    "id": "Gul",
+    "cloud": 77,
+    "humidity": 93,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Haro",
+    "cloud": 43,
+    "humidity": 86,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Indus",
+    "cloud": 38,
+    "humidity": 49,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 5,
+    "id": "Jhelum",
+    "cloud": 96,
+    "humidity": 55,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 5,
+    "id": "Kaghan",
+    "cloud": 39,
+    "humidity": 13,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 5,
+    "id": "Loralai",
+    "cloud": 34,
+    "humidity": 13,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 6,
+    "id": "Astore",
+    "cloud": 83,
+    "humidity": 94,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 46,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Chitral",
+    "cloud": 46,
+    "humidity": 76,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Dadu",
+    "cloud": 90,
+    "humidity": 31,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Eagle",
+    "cloud": 36,
+    "humidity": 46,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 6,
+    "id": "Fateh",
+    "cloud": 4,
+    "humidity": 14,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 6,
+    "id": "Gul",
+    "cloud": 56,
+    "humidity": 67,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Haro",
+    "cloud": 98,
+    "humidity": 15,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Indus",
+    "cloud": 65,
+    "humidity": 41,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 6,
+    "id": "Jhelum",
+    "cloud": 72,
+    "humidity": 98,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 6,
+    "id": "Kaghan",
+    "cloud": 5,
+    "humidity": 70,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 6,
+    "id": "Loralai",
+    "cloud": 79,
+    "humidity": 64,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Astore",
+    "cloud": 73,
+    "humidity": 18,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Bannu",
+    "cloud": 94,
+    "humidity": 71,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 7,
+    "id": "Chitral",
+    "cloud": 29,
+    "humidity": 55,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Dadu",
+    "cloud": 6,
+    "humidity": 60,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Eagle",
+    "cloud": 20,
+    "humidity": 59,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Fateh",
+    "cloud": 95,
+    "humidity": 43,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 7,
+    "id": "Gul",
+    "cloud": 78,
+    "humidity": 63,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Haro",
+    "cloud": 95,
+    "humidity": 36,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 7,
+    "id": "Indus",
+    "cloud": 69,
+    "humidity": 54,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 7,
+    "id": "Jhelum",
+    "cloud": 60,
+    "humidity": 55,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 7,
+    "id": "Kaghan",
+    "cloud": 38,
+    "humidity": 34,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 7,
+    "id": "Loralai",
+    "cloud": 26,
+    "humidity": 13,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Astore",
+    "cloud": 94,
+    "humidity": 68,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 8,
+    "id": "Bannu",
+    "cloud": 5,
+    "humidity": 48,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Chitral",
+    "cloud": 45,
+    "humidity": 45,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 8,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 35,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Eagle",
+    "cloud": 8,
+    "humidity": 90,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Fateh",
+    "cloud": 36,
+    "humidity": 91,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Gul",
+    "cloud": 12,
+    "humidity": 77,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 8,
+    "id": "Haro",
+    "cloud": 11,
+    "humidity": 71,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Indus",
+    "cloud": 13,
+    "humidity": 43,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 8,
+    "id": "Jhelum",
+    "cloud": 51,
+    "humidity": 42,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 8,
+    "id": "Kaghan",
+    "cloud": 80,
+    "humidity": 58,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 8,
+    "id": "Loralai",
+    "cloud": 26,
+    "humidity": 31,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Astore",
+    "cloud": 23,
+    "humidity": 83,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Bannu",
+    "cloud": 39,
+    "humidity": 31,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Chitral",
+    "cloud": 38,
+    "humidity": 91,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Dadu",
+    "cloud": 30,
+    "humidity": 14,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Eagle",
+    "cloud": 71,
+    "humidity": 85,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Fateh",
+    "cloud": 42,
+    "humidity": 48,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Gul",
+    "cloud": 71,
+    "humidity": 88,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Haro",
+    "cloud": 74,
+    "humidity": 86,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Indus",
+    "cloud": 41,
+    "humidity": 24,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 9,
+    "id": "Jhelum",
+    "cloud": 24,
+    "humidity": 96,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Kaghan",
+    "cloud": 72,
+    "humidity": 34,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 9,
+    "id": "Loralai",
+    "cloud": 15,
+    "humidity": 10,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Astore",
+    "cloud": 8,
+    "humidity": 17,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Bannu",
+    "cloud": 82,
+    "humidity": 97,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Chitral",
+    "cloud": 83,
+    "humidity": 92,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 10,
+    "id": "Dadu",
+    "cloud": 21,
+    "humidity": 97,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Eagle",
+    "cloud": 76,
+    "humidity": 64,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 10,
+    "id": "Fateh",
+    "cloud": 25,
+    "humidity": 55,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Gul",
+    "cloud": 24,
+    "humidity": 26,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 10,
+    "id": "Haro",
+    "cloud": 40,
+    "humidity": 74,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Indus",
+    "cloud": 59,
+    "humidity": 83,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 10,
+    "id": "Jhelum",
+    "cloud": 55,
+    "humidity": 94,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Kaghan",
+    "cloud": 33,
+    "humidity": 33,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 10,
+    "id": "Loralai",
+    "cloud": 73,
+    "humidity": 94,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Astore",
+    "cloud": 65,
+    "humidity": 35,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 11,
+    "id": "Bannu",
+    "cloud": 93,
+    "humidity": 34,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Chitral",
+    "cloud": 27,
+    "humidity": 21,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 11,
+    "id": "Dadu",
+    "cloud": 22,
+    "humidity": 75,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 11,
+    "id": "Eagle",
+    "cloud": 12,
+    "humidity": 87,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 11,
+    "id": "Fateh",
+    "cloud": 17,
+    "humidity": 35,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 11,
+    "id": "Gul",
+    "cloud": 82,
+    "humidity": 69,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Haro",
+    "cloud": 59,
+    "humidity": 54,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Indus",
+    "cloud": 43,
+    "humidity": 30,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Jhelum",
+    "cloud": 10,
+    "humidity": 55,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Kaghan",
+    "cloud": 39,
+    "humidity": 97,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 11,
+    "id": "Loralai",
+    "cloud": 0,
+    "humidity": 90,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Astore",
+    "cloud": 59,
+    "humidity": 21,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 12,
+    "id": "Bannu",
+    "cloud": 31,
+    "humidity": 96,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Chitral",
+    "cloud": 36,
+    "humidity": 30,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Dadu",
+    "cloud": 9,
+    "humidity": 46,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 12,
+    "id": "Eagle",
+    "cloud": 10,
+    "humidity": 16,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Fateh",
+    "cloud": 0,
+    "humidity": 41,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Gul",
+    "cloud": 51,
+    "humidity": 46,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Haro",
+    "cloud": 3,
+    "humidity": 46,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Indus",
+    "cloud": 65,
+    "humidity": 24,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Jhelum",
+    "cloud": 64,
+    "humidity": 52,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 12,
+    "id": "Kaghan",
+    "cloud": 58,
+    "humidity": 37,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 12,
+    "id": "Loralai",
+    "cloud": 57,
+    "humidity": 80,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 13,
+    "id": "Astore",
+    "cloud": 88,
+    "humidity": 81,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 13,
+    "id": "Bannu",
+    "cloud": 39,
+    "humidity": 11,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Chitral",
+    "cloud": 21,
+    "humidity": 23,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Dadu",
+    "cloud": 65,
+    "humidity": 57,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Eagle",
+    "cloud": 69,
+    "humidity": 28,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 13,
+    "id": "Fateh",
+    "cloud": 61,
+    "humidity": 53,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Gul",
+    "cloud": 0,
+    "humidity": 20,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Haro",
+    "cloud": 27,
+    "humidity": 54,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Indus",
+    "cloud": 92,
+    "humidity": 49,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 13,
+    "id": "Jhelum",
+    "cloud": 92,
+    "humidity": 56,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 13,
+    "id": "Kaghan",
+    "cloud": 36,
+    "humidity": 48,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 13,
+    "id": "Loralai",
+    "cloud": 15,
+    "humidity": 76,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Astore",
+    "cloud": 58,
+    "humidity": 12,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 14,
+    "id": "Bannu",
+    "cloud": 86,
+    "humidity": 80,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Chitral",
+    "cloud": 95,
+    "humidity": 41,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Dadu",
+    "cloud": 41,
+    "humidity": 45,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Eagle",
+    "cloud": 2,
+    "humidity": 51,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 14,
+    "id": "Fateh",
+    "cloud": 53,
+    "humidity": 61,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Gul",
+    "cloud": 29,
+    "humidity": 28,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 14,
+    "id": "Haro",
+    "cloud": 87,
+    "humidity": 38,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Indus",
+    "cloud": 81,
+    "humidity": 89,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 14,
+    "id": "Jhelum",
+    "cloud": 26,
+    "humidity": 80,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 14,
+    "id": "Kaghan",
+    "cloud": 83,
+    "humidity": 15,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 14,
+    "id": "Loralai",
+    "cloud": 25,
+    "humidity": 85,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Astore",
+    "cloud": 14,
+    "humidity": 57,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Bannu",
+    "cloud": 51,
+    "humidity": 59,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Chitral",
+    "cloud": 27,
+    "humidity": 19,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 15,
+    "id": "Dadu",
+    "cloud": 51,
+    "humidity": 44,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Eagle",
+    "cloud": 68,
+    "humidity": 81,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 15,
+    "id": "Fateh",
+    "cloud": 41,
+    "humidity": 86,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Gul",
+    "cloud": 26,
+    "humidity": 38,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Haro",
+    "cloud": 41,
+    "humidity": 87,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 15,
+    "id": "Indus",
+    "cloud": 68,
+    "humidity": 99,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 15,
+    "id": "Jhelum",
+    "cloud": 75,
+    "humidity": 38,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 15,
+    "id": "Kaghan",
+    "cloud": 67,
+    "humidity": 19,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 15,
+    "id": "Loralai",
+    "cloud": 88,
+    "humidity": 53,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 16,
+    "id": "Astore",
+    "cloud": 55,
+    "humidity": 10,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 48,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Chitral",
+    "cloud": 82,
+    "humidity": 74,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Dadu",
+    "cloud": 89,
+    "humidity": 60,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 16,
+    "id": "Eagle",
+    "cloud": 7,
+    "humidity": 95,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Fateh",
+    "cloud": 24,
+    "humidity": 13,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Gul",
+    "cloud": 82,
+    "humidity": 13,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 16,
+    "id": "Haro",
+    "cloud": 89,
+    "humidity": 60,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 16,
+    "id": "Indus",
+    "cloud": 8,
+    "humidity": 13,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Jhelum",
+    "cloud": 13,
+    "humidity": 27,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 16,
+    "id": "Kaghan",
+    "cloud": 78,
+    "humidity": 46,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 16,
+    "id": "Loralai",
+    "cloud": 78,
+    "humidity": 26,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Astore",
+    "cloud": 71,
+    "humidity": 68,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Bannu",
+    "cloud": 22,
+    "humidity": 91,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Chitral",
+    "cloud": 49,
+    "humidity": 20,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Dadu",
+    "cloud": 68,
+    "humidity": 45,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Eagle",
+    "cloud": 74,
+    "humidity": 63,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Fateh",
+    "cloud": 46,
+    "humidity": 51,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Gul",
+    "cloud": 34,
+    "humidity": 75,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Haro",
+    "cloud": 19,
+    "humidity": 86,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 17,
+    "id": "Indus",
+    "cloud": 3,
+    "humidity": 66,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Jhelum",
+    "cloud": 64,
+    "humidity": 21,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Kaghan",
+    "cloud": 28,
+    "humidity": 67,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 17,
+    "id": "Loralai",
+    "cloud": 25,
+    "humidity": 13,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Astore",
+    "cloud": 62,
+    "humidity": 16,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Bannu",
+    "cloud": 8,
+    "humidity": 68,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Chitral",
+    "cloud": 96,
+    "humidity": 80,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Dadu",
+    "cloud": 11,
+    "humidity": 25,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Eagle",
+    "cloud": 76,
+    "humidity": 92,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 18,
+    "id": "Fateh",
+    "cloud": 97,
+    "humidity": 17,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 18,
+    "id": "Gul",
+    "cloud": 52,
+    "humidity": 35,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 18,
+    "id": "Haro",
+    "cloud": 7,
+    "humidity": 67,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Indus",
+    "cloud": 72,
+    "humidity": 65,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 18,
+    "id": "Jhelum",
+    "cloud": 63,
+    "humidity": 70,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 18,
+    "id": "Kaghan",
+    "cloud": 89,
+    "humidity": 47,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 18,
+    "id": "Loralai",
+    "cloud": 11,
+    "humidity": 55,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 19,
+    "id": "Astore",
+    "cloud": 23,
+    "humidity": 66,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 19,
+    "id": "Bannu",
+    "cloud": 74,
+    "humidity": 75,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Chitral",
+    "cloud": 38,
+    "humidity": 34,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 19,
+    "id": "Dadu",
+    "cloud": 96,
+    "humidity": 52,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Eagle",
+    "cloud": 59,
+    "humidity": 93,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 19,
+    "id": "Fateh",
+    "cloud": 65,
+    "humidity": 88,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Gul",
+    "cloud": 51,
+    "humidity": 51,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 19,
+    "id": "Haro",
+    "cloud": 83,
+    "humidity": 89,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Indus",
+    "cloud": 89,
+    "humidity": 51,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Jhelum",
+    "cloud": 96,
+    "humidity": 44,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Kaghan",
+    "cloud": 93,
+    "humidity": 47,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 19,
+    "id": "Loralai",
+    "cloud": 70,
+    "humidity": 28,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Astore",
+    "cloud": 16,
+    "humidity": 47,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Bannu",
+    "cloud": 97,
+    "humidity": 35,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Chitral",
+    "cloud": 89,
+    "humidity": 43,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Dadu",
+    "cloud": 43,
+    "humidity": 53,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Eagle",
+    "cloud": 96,
+    "humidity": 31,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Fateh",
+    "cloud": 36,
+    "humidity": 63,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Gul",
+    "cloud": 91,
+    "humidity": 69,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Haro",
+    "cloud": 24,
+    "humidity": 66,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Indus",
+    "cloud": 20,
+    "humidity": 99,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Jhelum",
+    "cloud": 62,
+    "humidity": 23,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 20,
+    "id": "Kaghan",
+    "cloud": 47,
+    "humidity": 35,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 20,
+    "id": "Loralai",
+    "cloud": 72,
+    "humidity": 29,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Astore",
+    "cloud": 25,
+    "humidity": 90,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Bannu",
+    "cloud": 37,
+    "humidity": 65,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Chitral",
+    "cloud": 90,
+    "humidity": 14,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 21,
+    "id": "Dadu",
+    "cloud": 32,
+    "humidity": 63,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Eagle",
+    "cloud": 85,
+    "humidity": 33,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 21,
+    "id": "Fateh",
+    "cloud": 1,
+    "humidity": 54,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Gul",
+    "cloud": 87,
+    "humidity": 74,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 21,
+    "id": "Haro",
+    "cloud": 62,
+    "humidity": 18,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Indus",
+    "cloud": 8,
+    "humidity": 21,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 21,
+    "id": "Jhelum",
+    "cloud": 63,
+    "humidity": 16,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 21,
+    "id": "Kaghan",
+    "cloud": 93,
+    "humidity": 97,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 21,
+    "id": "Loralai",
+    "cloud": 61,
+    "humidity": 80,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Astore",
+    "cloud": 99,
+    "humidity": 10,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 22,
+    "id": "Bannu",
+    "cloud": 93,
+    "humidity": 60,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 22,
+    "id": "Chitral",
+    "cloud": 0,
+    "humidity": 49,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Dadu",
+    "cloud": 16,
+    "humidity": 97,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Eagle",
+    "cloud": 26,
+    "humidity": 85,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Fateh",
+    "cloud": 42,
+    "humidity": 12,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Gul",
+    "cloud": 81,
+    "humidity": 40,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 22,
+    "id": "Haro",
+    "cloud": 83,
+    "humidity": 24,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Indus",
+    "cloud": 22,
+    "humidity": 16,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 22,
+    "id": "Jhelum",
+    "cloud": 78,
+    "humidity": 79,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 22,
+    "id": "Kaghan",
+    "cloud": 67,
+    "humidity": 53,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 22,
+    "id": "Loralai",
+    "cloud": 70,
+    "humidity": 37,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Astore",
+    "cloud": 33,
+    "humidity": 16,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 90,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Chitral",
+    "cloud": 11,
+    "humidity": 44,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Dadu",
+    "cloud": 66,
+    "humidity": 24,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 23,
+    "id": "Eagle",
+    "cloud": 61,
+    "humidity": 82,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Fateh",
+    "cloud": 95,
+    "humidity": 76,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Gul",
+    "cloud": 95,
+    "humidity": 75,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Haro",
+    "cloud": 9,
+    "humidity": 66,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 23,
+    "id": "Indus",
+    "cloud": 2,
+    "humidity": 61,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 23,
+    "id": "Jhelum",
+    "cloud": 98,
+    "humidity": 62,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 23,
+    "id": "Kaghan",
+    "cloud": 26,
+    "humidity": 61,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 23,
+    "id": "Loralai",
+    "cloud": 14,
+    "humidity": 54,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Astore",
+    "cloud": 38,
+    "humidity": 13,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Bannu",
+    "cloud": 72,
+    "humidity": 74,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 48,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Dadu",
+    "cloud": 21,
+    "humidity": 11,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Eagle",
+    "cloud": 1,
+    "humidity": 97,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Fateh",
+    "cloud": 69,
+    "humidity": 19,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Gul",
+    "cloud": 46,
+    "humidity": 14,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Haro",
+    "cloud": 74,
+    "humidity": 68,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Indus",
+    "cloud": 41,
+    "humidity": 73,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 24,
+    "id": "Jhelum",
+    "cloud": 23,
+    "humidity": 72,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 24,
+    "id": "Kaghan",
+    "cloud": 47,
+    "humidity": 20,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 24,
+    "id": "Loralai",
+    "cloud": 4,
+    "humidity": 91,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Astore",
+    "cloud": 93,
+    "humidity": 67,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Bannu",
+    "cloud": 47,
+    "humidity": 21,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Chitral",
+    "cloud": 54,
+    "humidity": 28,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Dadu",
+    "cloud": 74,
+    "humidity": 54,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Eagle",
+    "cloud": 16,
+    "humidity": 42,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Fateh",
+    "cloud": 89,
+    "humidity": 55,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Gul",
+    "cloud": 52,
+    "humidity": 38,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Haro",
+    "cloud": 14,
+    "humidity": 73,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Indus",
+    "cloud": 98,
+    "humidity": 60,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Jhelum",
+    "cloud": 33,
+    "humidity": 85,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 25,
+    "id": "Kaghan",
+    "cloud": 32,
+    "humidity": 74,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 25,
+    "id": "Loralai",
+    "cloud": 87,
+    "humidity": 84,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 26,
+    "id": "Astore",
+    "cloud": 99,
+    "humidity": 84,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 26,
+    "id": "Bannu",
+    "cloud": 33,
+    "humidity": 69,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Chitral",
+    "cloud": 18,
+    "humidity": 50,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Dadu",
+    "cloud": 56,
+    "humidity": 87,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Eagle",
+    "cloud": 34,
+    "humidity": 15,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Fateh",
+    "cloud": 20,
+    "humidity": 15,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Gul",
+    "cloud": 77,
+    "humidity": 15,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 26,
+    "id": "Haro",
+    "cloud": 54,
+    "humidity": 93,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 26,
+    "id": "Indus",
+    "cloud": 12,
+    "humidity": 66,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 26,
+    "id": "Jhelum",
+    "cloud": 55,
+    "humidity": 71,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Kaghan",
+    "cloud": 0,
+    "humidity": 48,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 26,
+    "id": "Loralai",
+    "cloud": 71,
+    "humidity": 46,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Astore",
+    "cloud": 77,
+    "humidity": 76,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Bannu",
+    "cloud": 30,
+    "humidity": 46,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Chitral",
+    "cloud": 37,
+    "humidity": 17,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Dadu",
+    "cloud": 2,
+    "humidity": 23,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Eagle",
+    "cloud": 23,
+    "humidity": 58,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Fateh",
+    "cloud": 77,
+    "humidity": 90,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Gul",
+    "cloud": 4,
+    "humidity": 58,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Haro",
+    "cloud": 22,
+    "humidity": 35,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Indus",
+    "cloud": 82,
+    "humidity": 45,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Jhelum",
+    "cloud": 26,
+    "humidity": 67,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 27,
+    "id": "Kaghan",
+    "cloud": 88,
+    "humidity": 40,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 27,
+    "id": "Loralai",
+    "cloud": 21,
+    "humidity": 69,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Astore",
+    "cloud": 64,
+    "humidity": 36,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Bannu",
+    "cloud": 75,
+    "humidity": 95,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 28,
+    "id": "Chitral",
+    "cloud": 22,
+    "humidity": 31,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Dadu",
+    "cloud": 72,
+    "humidity": 96,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 28,
+    "id": "Eagle",
+    "cloud": 17,
+    "humidity": 94,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Fateh",
+    "cloud": 27,
+    "humidity": 63,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Gul",
+    "cloud": 9,
+    "humidity": 85,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Haro",
+    "cloud": 25,
+    "humidity": 16,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Indus",
+    "cloud": 35,
+    "humidity": 91,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 28,
+    "id": "Jhelum",
+    "cloud": 43,
+    "humidity": 18,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Kaghan",
+    "cloud": 7,
+    "humidity": 23,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 28,
+    "id": "Loralai",
+    "cloud": 31,
+    "humidity": 36,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Astore",
+    "cloud": 97,
+    "humidity": 37,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Bannu",
+    "cloud": 15,
+    "humidity": 40,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 29,
+    "id": "Chitral",
+    "cloud": 26,
+    "humidity": 97,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Dadu",
+    "cloud": 74,
+    "humidity": 96,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Eagle",
+    "cloud": 86,
+    "humidity": 98,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Fateh",
+    "cloud": 61,
+    "humidity": 79,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Gul",
+    "cloud": 53,
+    "humidity": 71,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Haro",
+    "cloud": 81,
+    "humidity": 56,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 29,
+    "id": "Indus",
+    "cloud": 19,
+    "humidity": 72,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 29,
+    "id": "Jhelum",
+    "cloud": 10,
+    "humidity": 28,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 29,
+    "id": "Kaghan",
+    "cloud": 6,
+    "humidity": 66,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 29,
+    "id": "Loralai",
+    "cloud": 1,
+    "humidity": 78,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 30,
+    "id": "Astore",
+    "cloud": 56,
+    "humidity": 26,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Bannu",
+    "cloud": 48,
+    "humidity": 33,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 30,
+    "id": "Chitral",
+    "cloud": 93,
+    "humidity": 44,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Dadu",
+    "cloud": 78,
+    "humidity": 85,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Eagle",
+    "cloud": 11,
+    "humidity": 90,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 30,
+    "id": "Fateh",
+    "cloud": 73,
+    "humidity": 81,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Gul",
+    "cloud": 94,
+    "humidity": 64,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Haro",
+    "cloud": 50,
+    "humidity": 29,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Indus",
+    "cloud": 2,
+    "humidity": 91,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 30,
+    "id": "Jhelum",
+    "cloud": 27,
+    "humidity": 17,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 30,
+    "id": "Kaghan",
+    "cloud": 82,
+    "humidity": 12,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 30,
+    "id": "Loralai",
+    "cloud": 90,
+    "humidity": 73,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 31,
+    "id": "Astore",
+    "cloud": 16,
+    "humidity": 47,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Bannu",
+    "cloud": 51,
+    "humidity": 47,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 31,
+    "id": "Chitral",
+    "cloud": 67,
+    "humidity": 77,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 31,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 48,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Eagle",
+    "cloud": 48,
+    "humidity": 90,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Fateh",
+    "cloud": 38,
+    "humidity": 41,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Gul",
+    "cloud": 21,
+    "humidity": 46,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Haro",
+    "cloud": 2,
+    "humidity": 97,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Indus",
+    "cloud": 29,
+    "humidity": 40,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Jhelum",
+    "cloud": 75,
+    "humidity": 84,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Kaghan",
+    "cloud": 23,
+    "humidity": 31,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 31,
+    "id": "Loralai",
+    "cloud": 78,
+    "humidity": 42,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 32,
+    "id": "Astore",
+    "cloud": 12,
+    "humidity": 80,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Bannu",
+    "cloud": 60,
+    "humidity": 32,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Chitral",
+    "cloud": 53,
+    "humidity": 66,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Dadu",
+    "cloud": 6,
+    "humidity": 38,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Eagle",
+    "cloud": 81,
+    "humidity": 85,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 32,
+    "id": "Fateh",
+    "cloud": 86,
+    "humidity": 70,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 32,
+    "id": "Gul",
+    "cloud": 64,
+    "humidity": 89,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 32,
+    "id": "Haro",
+    "cloud": 54,
+    "humidity": 69,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Indus",
+    "cloud": 60,
+    "humidity": 85,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 32,
+    "id": "Jhelum",
+    "cloud": 51,
+    "humidity": 30,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Kaghan",
+    "cloud": 37,
+    "humidity": 63,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 32,
+    "id": "Loralai",
+    "cloud": 49,
+    "humidity": 16,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Astore",
+    "cloud": 83,
+    "humidity": 76,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Bannu",
+    "cloud": 86,
+    "humidity": 22,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 33,
+    "id": "Chitral",
+    "cloud": 84,
+    "humidity": 45,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 33,
+    "id": "Dadu",
+    "cloud": 9,
+    "humidity": 30,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 33,
+    "id": "Eagle",
+    "cloud": 56,
+    "humidity": 45,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Fateh",
+    "cloud": 88,
+    "humidity": 35,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 33,
+    "id": "Gul",
+    "cloud": 44,
+    "humidity": 58,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Haro",
+    "cloud": 4,
+    "humidity": 25,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Indus",
+    "cloud": 69,
+    "humidity": 68,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Jhelum",
+    "cloud": 20,
+    "humidity": 28,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 33,
+    "id": "Kaghan",
+    "cloud": 33,
+    "humidity": 11,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 33,
+    "id": "Loralai",
+    "cloud": 66,
+    "humidity": 81,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Astore",
+    "cloud": 57,
+    "humidity": 17,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Bannu",
+    "cloud": 77,
+    "humidity": 43,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Chitral",
+    "cloud": 51,
+    "humidity": 44,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 27,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Eagle",
+    "cloud": 20,
+    "humidity": 31,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Fateh",
+    "cloud": 51,
+    "humidity": 32,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Gul",
+    "cloud": 22,
+    "humidity": 64,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Haro",
+    "cloud": 36,
+    "humidity": 17,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Indus",
+    "cloud": 51,
+    "humidity": 45,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 34,
+    "id": "Jhelum",
+    "cloud": 1,
+    "humidity": 36,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Kaghan",
+    "cloud": 48,
+    "humidity": 41,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 34,
+    "id": "Loralai",
+    "cloud": 48,
+    "humidity": 34,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Astore",
+    "cloud": 26,
+    "humidity": 68,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 35,
+    "id": "Bannu",
+    "cloud": 98,
+    "humidity": 72,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 93,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 35,
+    "id": "Dadu",
+    "cloud": 75,
+    "humidity": 52,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 35,
+    "id": "Eagle",
+    "cloud": 92,
+    "humidity": 36,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Fateh",
+    "cloud": 33,
+    "humidity": 26,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 35,
+    "id": "Gul",
+    "cloud": 66,
+    "humidity": 61,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 35,
+    "id": "Haro",
+    "cloud": 47,
+    "humidity": 50,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Indus",
+    "cloud": 33,
+    "humidity": 14,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Jhelum",
+    "cloud": 57,
+    "humidity": 61,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Kaghan",
+    "cloud": 90,
+    "humidity": 22,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 35,
+    "id": "Loralai",
+    "cloud": 50,
+    "humidity": 54,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Astore",
+    "cloud": 43,
+    "humidity": 92,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Bannu",
+    "cloud": 14,
+    "humidity": 65,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Chitral",
+    "cloud": 36,
+    "humidity": 60,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 36,
+    "id": "Dadu",
+    "cloud": 87,
+    "humidity": 15,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Eagle",
+    "cloud": 98,
+    "humidity": 76,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 36,
+    "id": "Fateh",
+    "cloud": 72,
+    "humidity": 13,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Gul",
+    "cloud": 37,
+    "humidity": 51,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Haro",
+    "cloud": 99,
+    "humidity": 82,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 36,
+    "id": "Indus",
+    "cloud": 2,
+    "humidity": 50,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Jhelum",
+    "cloud": 51,
+    "humidity": 49,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Kaghan",
+    "cloud": 54,
+    "humidity": 38,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 36,
+    "id": "Loralai",
+    "cloud": 19,
+    "humidity": 67,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Astore",
+    "cloud": 14,
+    "humidity": 64,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Bannu",
+    "cloud": 26,
+    "humidity": 69,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 12,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Dadu",
+    "cloud": 16,
+    "humidity": 49,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Eagle",
+    "cloud": 92,
+    "humidity": 91,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 37,
+    "id": "Fateh",
+    "cloud": 68,
+    "humidity": 79,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Gul",
+    "cloud": 23,
+    "humidity": 70,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Haro",
+    "cloud": 64,
+    "humidity": 32,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 37,
+    "id": "Indus",
+    "cloud": 32,
+    "humidity": 45,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 37,
+    "id": "Jhelum",
+    "cloud": 61,
+    "humidity": 60,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 37,
+    "id": "Kaghan",
+    "cloud": 95,
+    "humidity": 65,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 37,
+    "id": "Loralai",
+    "cloud": 26,
+    "humidity": 26,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 38,
+    "id": "Astore",
+    "cloud": 90,
+    "humidity": 85,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Bannu",
+    "cloud": 47,
+    "humidity": 87,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Chitral",
+    "cloud": 83,
+    "humidity": 48,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Dadu",
+    "cloud": 57,
+    "humidity": 91,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Eagle",
+    "cloud": 12,
+    "humidity": 40,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Fateh",
+    "cloud": 49,
+    "humidity": 81,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 38,
+    "id": "Gul",
+    "cloud": 77,
+    "humidity": 40,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Haro",
+    "cloud": 84,
+    "humidity": 37,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 38,
+    "id": "Indus",
+    "cloud": 54,
+    "humidity": 32,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 38,
+    "id": "Jhelum",
+    "cloud": 69,
+    "humidity": 44,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 38,
+    "id": "Kaghan",
+    "cloud": 36,
+    "humidity": 57,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 38,
+    "id": "Loralai",
+    "cloud": 52,
+    "humidity": 82,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Astore",
+    "cloud": 9,
+    "humidity": 41,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Bannu",
+    "cloud": 10,
+    "humidity": 80,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Chitral",
+    "cloud": 69,
+    "humidity": 56,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 39,
+    "id": "Dadu",
+    "cloud": 15,
+    "humidity": 44,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 39,
+    "id": "Eagle",
+    "cloud": 66,
+    "humidity": 74,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 39,
+    "id": "Fateh",
+    "cloud": 4,
+    "humidity": 29,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Gul",
+    "cloud": 40,
+    "humidity": 65,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Haro",
+    "cloud": 46,
+    "humidity": 33,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Indus",
+    "cloud": 72,
+    "humidity": 12,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 39,
+    "id": "Jhelum",
+    "cloud": 88,
+    "humidity": 91,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 39,
+    "id": "Kaghan",
+    "cloud": 85,
+    "humidity": 30,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 39,
+    "id": "Loralai",
+    "cloud": 77,
+    "humidity": 18,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Astore",
+    "cloud": 47,
+    "humidity": 48,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Bannu",
+    "cloud": 76,
+    "humidity": 86,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Chitral",
+    "cloud": 0,
+    "humidity": 82,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 40,
+    "id": "Dadu",
+    "cloud": 73,
+    "humidity": 63,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Eagle",
+    "cloud": 74,
+    "humidity": 79,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Fateh",
+    "cloud": 27,
+    "humidity": 33,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Gul",
+    "cloud": 74,
+    "humidity": 25,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Haro",
+    "cloud": 29,
+    "humidity": 26,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Indus",
+    "cloud": 42,
+    "humidity": 78,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Jhelum",
+    "cloud": 56,
+    "humidity": 61,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Kaghan",
+    "cloud": 87,
+    "humidity": 99,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 40,
+    "id": "Loralai",
+    "cloud": 40,
+    "humidity": 73,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Astore",
+    "cloud": 25,
+    "humidity": 79,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Bannu",
+    "cloud": 64,
+    "humidity": 38,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Chitral",
+    "cloud": 39,
+    "humidity": 60,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 41,
+    "id": "Dadu",
+    "cloud": 70,
+    "humidity": 31,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Eagle",
+    "cloud": 29,
+    "humidity": 82,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Fateh",
+    "cloud": 69,
+    "humidity": 71,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Gul",
+    "cloud": 95,
+    "humidity": 33,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Haro",
+    "cloud": 67,
+    "humidity": 19,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Indus",
+    "cloud": 0,
+    "humidity": 65,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 41,
+    "id": "Jhelum",
+    "cloud": 13,
+    "humidity": 70,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 41,
+    "id": "Kaghan",
+    "cloud": 86,
+    "humidity": 95,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 41,
+    "id": "Loralai",
+    "cloud": 84,
+    "humidity": 67,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 42,
+    "id": "Astore",
+    "cloud": 63,
+    "humidity": 24,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Bannu",
+    "cloud": 30,
+    "humidity": 14,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Chitral",
+    "cloud": 31,
+    "humidity": 28,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Dadu",
+    "cloud": 10,
+    "humidity": 19,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Eagle",
+    "cloud": 67,
+    "humidity": 77,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 42,
+    "id": "Fateh",
+    "cloud": 86,
+    "humidity": 64,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 42,
+    "id": "Gul",
+    "cloud": 32,
+    "humidity": 33,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Haro",
+    "cloud": 79,
+    "humidity": 91,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Indus",
+    "cloud": 69,
+    "humidity": 47,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 42,
+    "id": "Jhelum",
+    "cloud": 92,
+    "humidity": 92,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 42,
+    "id": "Kaghan",
+    "cloud": 89,
+    "humidity": 23,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 42,
+    "id": "Loralai",
+    "cloud": 67,
+    "humidity": 49,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Astore",
+    "cloud": 46,
+    "humidity": 15,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Bannu",
+    "cloud": 90,
+    "humidity": 21,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Chitral",
+    "cloud": 71,
+    "humidity": 87,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Dadu",
+    "cloud": 32,
+    "humidity": 93,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Eagle",
+    "cloud": 8,
+    "humidity": 40,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 43,
+    "id": "Fateh",
+    "cloud": 19,
+    "humidity": 31,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 43,
+    "id": "Gul",
+    "cloud": 76,
+    "humidity": 73,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Haro",
+    "cloud": 24,
+    "humidity": 50,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 43,
+    "id": "Indus",
+    "cloud": 13,
+    "humidity": 10,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 43,
+    "id": "Jhelum",
+    "cloud": 88,
+    "humidity": 13,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 43,
+    "id": "Kaghan",
+    "cloud": 11,
+    "humidity": 59,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 43,
+    "id": "Loralai",
+    "cloud": 68,
+    "humidity": 61,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 44,
+    "id": "Astore",
+    "cloud": 39,
+    "humidity": 49,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 44,
+    "id": "Bannu",
+    "cloud": 41,
+    "humidity": 11,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Chitral",
+    "cloud": 47,
+    "humidity": 65,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Dadu",
+    "cloud": 35,
+    "humidity": 65,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 44,
+    "id": "Eagle",
+    "cloud": 12,
+    "humidity": 70,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Fateh",
+    "cloud": 44,
+    "humidity": 95,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 44,
+    "id": "Gul",
+    "cloud": 54,
+    "humidity": 49,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Haro",
+    "cloud": 20,
+    "humidity": 26,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Indus",
+    "cloud": 74,
+    "humidity": 91,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 44,
+    "id": "Jhelum",
+    "cloud": 13,
+    "humidity": 19,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Kaghan",
+    "cloud": 65,
+    "humidity": 15,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 44,
+    "id": "Loralai",
+    "cloud": 96,
+    "humidity": 40,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Astore",
+    "cloud": 74,
+    "humidity": 50,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Bannu",
+    "cloud": 69,
+    "humidity": 51,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Chitral",
+    "cloud": 31,
+    "humidity": 10,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Dadu",
+    "cloud": 26,
+    "humidity": 24,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Eagle",
+    "cloud": 99,
+    "humidity": 51,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Fateh",
+    "cloud": 9,
+    "humidity": 22,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Gul",
+    "cloud": 83,
+    "humidity": 95,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Haro",
+    "cloud": 47,
+    "humidity": 11,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Indus",
+    "cloud": 29,
+    "humidity": 47,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Jhelum",
+    "cloud": 72,
+    "humidity": 38,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 45,
+    "id": "Kaghan",
+    "cloud": 58,
+    "humidity": 69,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 45,
+    "id": "Loralai",
+    "cloud": 76,
+    "humidity": 57,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Astore",
+    "cloud": 59,
+    "humidity": 38,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 34,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 46,
+    "id": "Chitral",
+    "cloud": 5,
+    "humidity": 68,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 46,
+    "id": "Dadu",
+    "cloud": 90,
+    "humidity": 96,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Eagle",
+    "cloud": 34,
+    "humidity": 69,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 46,
+    "id": "Fateh",
+    "cloud": 4,
+    "humidity": 98,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 46,
+    "id": "Gul",
+    "cloud": 86,
+    "humidity": 89,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Haro",
+    "cloud": 78,
+    "humidity": 99,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Indus",
+    "cloud": 34,
+    "humidity": 79,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Jhelum",
+    "cloud": 87,
+    "humidity": 16,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Kaghan",
+    "cloud": 87,
+    "humidity": 45,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 46,
+    "id": "Loralai",
+    "cloud": 34,
+    "humidity": 36,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 47,
+    "id": "Astore",
+    "cloud": 97,
+    "humidity": 27,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Bannu",
+    "cloud": 78,
+    "humidity": 72,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Chitral",
+    "cloud": 16,
+    "humidity": 55,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 47,
+    "id": "Dadu",
+    "cloud": 9,
+    "humidity": 43,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 47,
+    "id": "Eagle",
+    "cloud": 83,
+    "humidity": 62,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Fateh",
+    "cloud": 51,
+    "humidity": 60,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Gul",
+    "cloud": 60,
+    "humidity": 97,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 47,
+    "id": "Haro",
+    "cloud": 50,
+    "humidity": 19,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Indus",
+    "cloud": 54,
+    "humidity": 42,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Jhelum",
+    "cloud": 59,
+    "humidity": 98,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Kaghan",
+    "cloud": 64,
+    "humidity": 59,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 47,
+    "id": "Loralai",
+    "cloud": 36,
+    "humidity": 70,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 48,
+    "id": "Astore",
+    "cloud": 26,
+    "humidity": 67,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Bannu",
+    "cloud": 19,
+    "humidity": 32,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Chitral",
+    "cloud": 52,
+    "humidity": 71,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Dadu",
+    "cloud": 47,
+    "humidity": 85,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 48,
+    "id": "Eagle",
+    "cloud": 95,
+    "humidity": 48,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Fateh",
+    "cloud": 81,
+    "humidity": 46,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Gul",
+    "cloud": 25,
+    "humidity": 24,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Haro",
+    "cloud": 86,
+    "humidity": 72,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 48,
+    "id": "Indus",
+    "cloud": 25,
+    "humidity": 89,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Jhelum",
+    "cloud": 50,
+    "humidity": 50,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 48,
+    "id": "Kaghan",
+    "cloud": 28,
+    "humidity": 79,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 48,
+    "id": "Loralai",
+    "cloud": 67,
+    "humidity": 43,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 49,
+    "id": "Astore",
+    "cloud": 21,
+    "humidity": 41,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 49,
+    "id": "Bannu",
+    "cloud": 80,
+    "humidity": 71,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Chitral",
+    "cloud": 43,
+    "humidity": 56,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Dadu",
+    "cloud": 90,
+    "humidity": 13,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Eagle",
+    "cloud": 38,
+    "humidity": 42,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Fateh",
+    "cloud": 75,
+    "humidity": 64,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Gul",
+    "cloud": 91,
+    "humidity": 37,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Haro",
+    "cloud": 72,
+    "humidity": 80,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 49,
+    "id": "Indus",
+    "cloud": 33,
+    "humidity": 39,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 49,
+    "id": "Jhelum",
+    "cloud": 36,
+    "humidity": 38,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Kaghan",
+    "cloud": 53,
+    "humidity": 82,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 49,
+    "id": "Loralai",
+    "cloud": 42,
+    "humidity": 42,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Astore",
+    "cloud": 80,
+    "humidity": 38,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 50,
+    "id": "Bannu",
+    "cloud": 18,
+    "humidity": 57,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Chitral",
+    "cloud": 26,
+    "humidity": 30,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Dadu",
+    "cloud": 80,
+    "humidity": 42,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 50,
+    "id": "Eagle",
+    "cloud": 9,
+    "humidity": 30,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 50,
+    "id": "Fateh",
+    "cloud": 3,
+    "humidity": 38,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Gul",
+    "cloud": 14,
+    "humidity": 95,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Haro",
+    "cloud": 64,
+    "humidity": 27,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Indus",
+    "cloud": 3,
+    "humidity": 58,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 50,
+    "id": "Jhelum",
+    "cloud": 86,
+    "humidity": 16,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 50,
+    "id": "Kaghan",
+    "cloud": 81,
+    "humidity": 45,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 50,
+    "id": "Loralai",
+    "cloud": 28,
+    "humidity": 34,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 51,
+    "id": "Astore",
+    "cloud": 0,
+    "humidity": 24,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 51,
+    "id": "Bannu",
+    "cloud": 8,
+    "humidity": 57,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 51,
+    "id": "Chitral",
+    "cloud": 10,
+    "humidity": 86,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Dadu",
+    "cloud": 74,
+    "humidity": 92,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Eagle",
+    "cloud": 98,
+    "humidity": 89,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Fateh",
+    "cloud": 62,
+    "humidity": 11,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Gul",
+    "cloud": 26,
+    "humidity": 90,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Haro",
+    "cloud": 56,
+    "humidity": 97,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Indus",
+    "cloud": 45,
+    "humidity": 85,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Jhelum",
+    "cloud": 86,
+    "humidity": 18,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Kaghan",
+    "cloud": 43,
+    "humidity": 62,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 51,
+    "id": "Loralai",
+    "cloud": 5,
+    "humidity": 33,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Astore",
+    "cloud": 60,
+    "humidity": 75,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 52,
+    "id": "Bannu",
+    "cloud": 16,
+    "humidity": 59,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Chitral",
+    "cloud": 92,
+    "humidity": 82,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 52,
+    "id": "Dadu",
+    "cloud": 67,
+    "humidity": 73,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 52,
+    "id": "Eagle",
+    "cloud": 5,
+    "humidity": 51,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Fateh",
+    "cloud": 47,
+    "humidity": 21,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 52,
+    "id": "Gul",
+    "cloud": 57,
+    "humidity": 65,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 52,
+    "id": "Haro",
+    "cloud": 58,
+    "humidity": 48,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Indus",
+    "cloud": 53,
+    "humidity": 83,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Jhelum",
+    "cloud": 55,
+    "humidity": 51,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Kaghan",
+    "cloud": 50,
+    "humidity": 70,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 52,
+    "id": "Loralai",
+    "cloud": 40,
+    "humidity": 42,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 53,
+    "id": "Astore",
+    "cloud": 45,
+    "humidity": 14,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Bannu",
+    "cloud": 18,
+    "humidity": 75,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Chitral",
+    "cloud": 32,
+    "humidity": 24,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Dadu",
+    "cloud": 23,
+    "humidity": 43,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Eagle",
+    "cloud": 17,
+    "humidity": 51,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Fateh",
+    "cloud": 70,
+    "humidity": 99,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 53,
+    "id": "Gul",
+    "cloud": 52,
+    "humidity": 28,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Haro",
+    "cloud": 48,
+    "humidity": 13,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Indus",
+    "cloud": 74,
+    "humidity": 39,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Jhelum",
+    "cloud": 4,
+    "humidity": 56,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 53,
+    "id": "Kaghan",
+    "cloud": 48,
+    "humidity": 64,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 53,
+    "id": "Loralai",
+    "cloud": 0,
+    "humidity": 17,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Astore",
+    "cloud": 93,
+    "humidity": 30,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Bannu",
+    "cloud": 18,
+    "humidity": 23,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Chitral",
+    "cloud": 18,
+    "humidity": 91,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Dadu",
+    "cloud": 69,
+    "humidity": 90,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Eagle",
+    "cloud": 68,
+    "humidity": 69,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Fateh",
+    "cloud": 42,
+    "humidity": 46,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Gul",
+    "cloud": 38,
+    "humidity": 92,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Haro",
+    "cloud": 8,
+    "humidity": 81,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 54,
+    "id": "Indus",
+    "cloud": 52,
+    "humidity": 58,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Jhelum",
+    "cloud": 99,
+    "humidity": 65,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Kaghan",
+    "cloud": 57,
+    "humidity": 10,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 54,
+    "id": "Loralai",
+    "cloud": 98,
+    "humidity": 50,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 55,
+    "id": "Astore",
+    "cloud": 73,
+    "humidity": 90,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 55,
+    "id": "Bannu",
+    "cloud": 59,
+    "humidity": 34,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 55,
+    "id": "Chitral",
+    "cloud": 30,
+    "humidity": 44,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Dadu",
+    "cloud": 53,
+    "humidity": 25,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Eagle",
+    "cloud": 18,
+    "humidity": 99,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Fateh",
+    "cloud": 35,
+    "humidity": 28,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Gul",
+    "cloud": 40,
+    "humidity": 26,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Haro",
+    "cloud": 6,
+    "humidity": 67,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Indus",
+    "cloud": 11,
+    "humidity": 22,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 55,
+    "id": "Jhelum",
+    "cloud": 62,
+    "humidity": 99,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 55,
+    "id": "Kaghan",
+    "cloud": 30,
+    "humidity": 42,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 55,
+    "id": "Loralai",
+    "cloud": 7,
+    "humidity": 95,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 56,
+    "id": "Astore",
+    "cloud": 13,
+    "humidity": 80,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Bannu",
+    "cloud": 56,
+    "humidity": 12,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Chitral",
+    "cloud": 62,
+    "humidity": 17,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 56,
+    "id": "Dadu",
+    "cloud": 38,
+    "humidity": 50,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Eagle",
+    "cloud": 91,
+    "humidity": 13,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Fateh",
+    "cloud": 55,
+    "humidity": 54,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Gul",
+    "cloud": 70,
+    "humidity": 62,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Haro",
+    "cloud": 25,
+    "humidity": 29,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 56,
+    "id": "Indus",
+    "cloud": 75,
+    "humidity": 36,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Jhelum",
+    "cloud": 95,
+    "humidity": 85,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 56,
+    "id": "Kaghan",
+    "cloud": 33,
+    "humidity": 90,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 56,
+    "id": "Loralai",
+    "cloud": 89,
+    "humidity": 58,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 57,
+    "id": "Astore",
+    "cloud": 63,
+    "humidity": 86,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 57,
+    "id": "Bannu",
+    "cloud": 61,
+    "humidity": 25,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Chitral",
+    "cloud": 65,
+    "humidity": 81,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 57,
+    "id": "Dadu",
+    "cloud": 59,
+    "humidity": 99,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Eagle",
+    "cloud": 33,
+    "humidity": 81,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Fateh",
+    "cloud": 15,
+    "humidity": 79,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Gul",
+    "cloud": 16,
+    "humidity": 25,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Haro",
+    "cloud": 25,
+    "humidity": 64,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Indus",
+    "cloud": 31,
+    "humidity": 88,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Jhelum",
+    "cloud": 14,
+    "humidity": 89,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Kaghan",
+    "cloud": 23,
+    "humidity": 77,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 57,
+    "id": "Loralai",
+    "cloud": 38,
+    "humidity": 34,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Astore",
+    "cloud": 43,
+    "humidity": 42,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Bannu",
+    "cloud": 90,
+    "humidity": 25,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Chitral",
+    "cloud": 94,
+    "humidity": 29,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Dadu",
+    "cloud": 5,
+    "humidity": 89,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 58,
+    "id": "Eagle",
+    "cloud": 70,
+    "humidity": 58,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Fateh",
+    "cloud": 13,
+    "humidity": 66,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 58,
+    "id": "Gul",
+    "cloud": 63,
+    "humidity": 63,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Haro",
+    "cloud": 82,
+    "humidity": 15,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 58,
+    "id": "Indus",
+    "cloud": 66,
+    "humidity": 84,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 58,
+    "id": "Jhelum",
+    "cloud": 6,
+    "humidity": 38,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 58,
+    "id": "Kaghan",
+    "cloud": 7,
+    "humidity": 83,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 58,
+    "id": "Loralai",
+    "cloud": 80,
+    "humidity": 55,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Astore",
+    "cloud": 26,
+    "humidity": 58,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Bannu",
+    "cloud": 98,
+    "humidity": 71,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Chitral",
+    "cloud": 83,
+    "humidity": 18,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Dadu",
+    "cloud": 3,
+    "humidity": 60,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Eagle",
+    "cloud": 66,
+    "humidity": 69,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Fateh",
+    "cloud": 26,
+    "humidity": 21,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Gul",
+    "cloud": 68,
+    "humidity": 88,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Haro",
+    "cloud": 13,
+    "humidity": 58,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 59,
+    "id": "Indus",
+    "cloud": 47,
+    "humidity": 54,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Jhelum",
+    "cloud": 40,
+    "humidity": 46,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Kaghan",
+    "cloud": 9,
+    "humidity": 60,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 59,
+    "id": "Loralai",
+    "cloud": 40,
+    "humidity": 70,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Astore",
+    "cloud": 22,
+    "humidity": 51,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Bannu",
+    "cloud": 7,
+    "humidity": 25,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 60,
+    "id": "Chitral",
+    "cloud": 94,
+    "humidity": 98,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Dadu",
+    "cloud": 16,
+    "humidity": 67,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 60,
+    "id": "Eagle",
+    "cloud": 85,
+    "humidity": 31,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 60,
+    "id": "Fateh",
+    "cloud": 6,
+    "humidity": 28,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 60,
+    "id": "Gul",
+    "cloud": 40,
+    "humidity": 16,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 60,
+    "id": "Haro",
+    "cloud": 56,
+    "humidity": 65,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Indus",
+    "cloud": 41,
+    "humidity": 61,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Jhelum",
+    "cloud": 64,
+    "humidity": 72,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Kaghan",
+    "cloud": 43,
+    "humidity": 88,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 60,
+    "id": "Loralai",
+    "cloud": 66,
+    "humidity": 69,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Astore",
+    "cloud": 53,
+    "humidity": 45,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Bannu",
+    "cloud": 76,
+    "humidity": 28,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Chitral",
+    "cloud": 99,
+    "humidity": 35,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Dadu",
+    "cloud": 38,
+    "humidity": 12,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Eagle",
+    "cloud": 64,
+    "humidity": 96,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Fateh",
+    "cloud": 26,
+    "humidity": 17,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Gul",
+    "cloud": 20,
+    "humidity": 35,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Haro",
+    "cloud": 44,
+    "humidity": 65,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Indus",
+    "cloud": 95,
+    "humidity": 10,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 61,
+    "id": "Jhelum",
+    "cloud": 43,
+    "humidity": 27,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Kaghan",
+    "cloud": 53,
+    "humidity": 74,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 61,
+    "id": "Loralai",
+    "cloud": 78,
+    "humidity": 31,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Astore",
+    "cloud": 87,
+    "humidity": 45,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Bannu",
+    "cloud": 15,
+    "humidity": 38,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Chitral",
+    "cloud": 92,
+    "humidity": 16,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Dadu",
+    "cloud": 36,
+    "humidity": 77,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Eagle",
+    "cloud": 86,
+    "humidity": 17,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Fateh",
+    "cloud": 61,
+    "humidity": 18,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Gul",
+    "cloud": 20,
+    "humidity": 43,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Haro",
+    "cloud": 51,
+    "humidity": 67,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Indus",
+    "cloud": 24,
+    "humidity": 35,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Jhelum",
+    "cloud": 62,
+    "humidity": 38,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 62,
+    "id": "Kaghan",
+    "cloud": 11,
+    "humidity": 20,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 62,
+    "id": "Loralai",
+    "cloud": 75,
+    "humidity": 85,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Astore",
+    "cloud": 7,
+    "humidity": 72,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Bannu",
+    "cloud": 86,
+    "humidity": 40,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Chitral",
+    "cloud": 98,
+    "humidity": 20,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Dadu",
+    "cloud": 70,
+    "humidity": 96,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Eagle",
+    "cloud": 14,
+    "humidity": 49,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Fateh",
+    "cloud": 85,
+    "humidity": 61,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Gul",
+    "cloud": 34,
+    "humidity": 32,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Haro",
+    "cloud": 39,
+    "humidity": 62,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Indus",
+    "cloud": 71,
+    "humidity": 53,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 63,
+    "id": "Jhelum",
+    "cloud": 86,
+    "humidity": 16,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Kaghan",
+    "cloud": 46,
+    "humidity": 41,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 63,
+    "id": "Loralai",
+    "cloud": 10,
+    "humidity": 96,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 64,
+    "id": "Astore",
+    "cloud": 79,
+    "humidity": 77,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 64,
+    "id": "Bannu",
+    "cloud": 31,
+    "humidity": 72,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 64,
+    "id": "Chitral",
+    "cloud": 52,
+    "humidity": 25,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Dadu",
+    "cloud": 99,
+    "humidity": 23,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Eagle",
+    "cloud": 53,
+    "humidity": 27,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Fateh",
+    "cloud": 16,
+    "humidity": 93,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 64,
+    "id": "Gul",
+    "cloud": 80,
+    "humidity": 78,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 64,
+    "id": "Haro",
+    "cloud": 49,
+    "humidity": 42,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Indus",
+    "cloud": 56,
+    "humidity": 20,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Jhelum",
+    "cloud": 63,
+    "humidity": 20,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Kaghan",
+    "cloud": 82,
+    "humidity": 66,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 64,
+    "id": "Loralai",
+    "cloud": 51,
+    "humidity": 59,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Astore",
+    "cloud": 52,
+    "humidity": 90,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Bannu",
+    "cloud": 7,
+    "humidity": 86,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Chitral",
+    "cloud": 95,
+    "humidity": 25,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Dadu",
+    "cloud": 32,
+    "humidity": 86,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Eagle",
+    "cloud": 39,
+    "humidity": 45,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Fateh",
+    "cloud": 61,
+    "humidity": 61,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Gul",
+    "cloud": 88,
+    "humidity": 48,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Haro",
+    "cloud": 18,
+    "humidity": 90,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Indus",
+    "cloud": 22,
+    "humidity": 12,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Jhelum",
+    "cloud": 43,
+    "humidity": 65,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 65,
+    "id": "Kaghan",
+    "cloud": 25,
+    "humidity": 51,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 65,
+    "id": "Loralai",
+    "cloud": 86,
+    "humidity": 26,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 66,
+    "id": "Astore",
+    "cloud": 56,
+    "humidity": 15,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Bannu",
+    "cloud": 99,
+    "humidity": 80,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 66,
+    "id": "Chitral",
+    "cloud": 41,
+    "humidity": 11,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Dadu",
+    "cloud": 17,
+    "humidity": 89,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Eagle",
+    "cloud": 39,
+    "humidity": 20,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 66,
+    "id": "Fateh",
+    "cloud": 36,
+    "humidity": 44,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Gul",
+    "cloud": 15,
+    "humidity": 53,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Haro",
+    "cloud": 71,
+    "humidity": 42,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 66,
+    "id": "Indus",
+    "cloud": 84,
+    "humidity": 41,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 66,
+    "id": "Jhelum",
+    "cloud": 18,
+    "humidity": 25,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Kaghan",
+    "cloud": 9,
+    "humidity": 92,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 66,
+    "id": "Loralai",
+    "cloud": 27,
+    "humidity": 44,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 67,
+    "id": "Astore",
+    "cloud": 80,
+    "humidity": 13,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 67,
+    "id": "Bannu",
+    "cloud": 15,
+    "humidity": 74,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Chitral",
+    "cloud": 0,
+    "humidity": 29,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Dadu",
+    "cloud": 30,
+    "humidity": 40,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Eagle",
+    "cloud": 97,
+    "humidity": 99,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 67,
+    "id": "Fateh",
+    "cloud": 44,
+    "humidity": 71,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 67,
+    "id": "Gul",
+    "cloud": 51,
+    "humidity": 42,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Haro",
+    "cloud": 62,
+    "humidity": 11,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Indus",
+    "cloud": 81,
+    "humidity": 95,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 67,
+    "id": "Jhelum",
+    "cloud": 41,
+    "humidity": 18,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Kaghan",
+    "cloud": 56,
+    "humidity": 38,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 67,
+    "id": "Loralai",
+    "cloud": 58,
+    "humidity": 69,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Astore",
+    "cloud": 69,
+    "humidity": 85,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Bannu",
+    "cloud": 95,
+    "humidity": 65,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Chitral",
+    "cloud": 78,
+    "humidity": 22,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 68,
+    "id": "Dadu",
+    "cloud": 46,
+    "humidity": 28,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 68,
+    "id": "Eagle",
+    "cloud": 95,
+    "humidity": 14,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Fateh",
+    "cloud": 72,
+    "humidity": 99,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 68,
+    "id": "Gul",
+    "cloud": 85,
+    "humidity": 75,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Haro",
+    "cloud": 80,
+    "humidity": 67,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Indus",
+    "cloud": 4,
+    "humidity": 23,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 68,
+    "id": "Jhelum",
+    "cloud": 35,
+    "humidity": 17,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 68,
+    "id": "Kaghan",
+    "cloud": 64,
+    "humidity": 46,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 68,
+    "id": "Loralai",
+    "cloud": 69,
+    "humidity": 52,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Astore",
+    "cloud": 77,
+    "humidity": 35,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Bannu",
+    "cloud": 97,
+    "humidity": 55,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Chitral",
+    "cloud": 65,
+    "humidity": 51,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 96,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Eagle",
+    "cloud": 95,
+    "humidity": 63,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Fateh",
+    "cloud": 73,
+    "humidity": 48,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Gul",
+    "cloud": 37,
+    "humidity": 89,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Haro",
+    "cloud": 11,
+    "humidity": 30,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Indus",
+    "cloud": 89,
+    "humidity": 71,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 69,
+    "id": "Jhelum",
+    "cloud": 20,
+    "humidity": 58,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Kaghan",
+    "cloud": 33,
+    "humidity": 30,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 69,
+    "id": "Loralai",
+    "cloud": 75,
+    "humidity": 33,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Astore",
+    "cloud": 18,
+    "humidity": 24,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Bannu",
+    "cloud": 27,
+    "humidity": 12,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Chitral",
+    "cloud": 36,
+    "humidity": 61,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Dadu",
+    "cloud": 47,
+    "humidity": 71,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Eagle",
+    "cloud": 47,
+    "humidity": 47,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Fateh",
+    "cloud": 59,
+    "humidity": 82,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Gul",
+    "cloud": 44,
+    "humidity": 24,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Haro",
+    "cloud": 10,
+    "humidity": 21,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Indus",
+    "cloud": 8,
+    "humidity": 93,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 70,
+    "id": "Jhelum",
+    "cloud": 8,
+    "humidity": 34,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Kaghan",
+    "cloud": 96,
+    "humidity": 61,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 70,
+    "id": "Loralai",
+    "cloud": 29,
+    "humidity": 59,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 71,
+    "id": "Astore",
+    "cloud": 37,
+    "humidity": 36,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 71,
+    "id": "Bannu",
+    "cloud": 11,
+    "humidity": 24,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Chitral",
+    "cloud": 63,
+    "humidity": 40,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Dadu",
+    "cloud": 8,
+    "humidity": 43,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Eagle",
+    "cloud": 27,
+    "humidity": 44,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Fateh",
+    "cloud": 79,
+    "humidity": 45,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 71,
+    "id": "Gul",
+    "cloud": 33,
+    "humidity": 39,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Haro",
+    "cloud": 77,
+    "humidity": 56,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 71,
+    "id": "Indus",
+    "cloud": 76,
+    "humidity": 22,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Jhelum",
+    "cloud": 71,
+    "humidity": 63,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 71,
+    "id": "Kaghan",
+    "cloud": 58,
+    "humidity": 37,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 71,
+    "id": "Loralai",
+    "cloud": 47,
+    "humidity": 37,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Astore",
+    "cloud": 63,
+    "humidity": 14,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Bannu",
+    "cloud": 32,
+    "humidity": 76,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Chitral",
+    "cloud": 55,
+    "humidity": 42,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Dadu",
+    "cloud": 32,
+    "humidity": 88,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 72,
+    "id": "Eagle",
+    "cloud": 32,
+    "humidity": 55,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Fateh",
+    "cloud": 0,
+    "humidity": 49,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 72,
+    "id": "Gul",
+    "cloud": 87,
+    "humidity": 19,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Haro",
+    "cloud": 43,
+    "humidity": 42,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Indus",
+    "cloud": 64,
+    "humidity": 27,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Jhelum",
+    "cloud": 29,
+    "humidity": 19,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Kaghan",
+    "cloud": 90,
+    "humidity": 76,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 72,
+    "id": "Loralai",
+    "cloud": 72,
+    "humidity": 25,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Astore",
+    "cloud": 20,
+    "humidity": 50,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Bannu",
+    "cloud": 40,
+    "humidity": 21,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Chitral",
+    "cloud": 74,
+    "humidity": 17,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 73,
+    "id": "Dadu",
+    "cloud": 64,
+    "humidity": 23,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Eagle",
+    "cloud": 80,
+    "humidity": 67,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 73,
+    "id": "Fateh",
+    "cloud": 92,
+    "humidity": 87,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 73,
+    "id": "Gul",
+    "cloud": 18,
+    "humidity": 17,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Haro",
+    "cloud": 2,
+    "humidity": 32,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Indus",
+    "cloud": 70,
+    "humidity": 80,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 73,
+    "id": "Jhelum",
+    "cloud": 48,
+    "humidity": 13,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 73,
+    "id": "Kaghan",
+    "cloud": 62,
+    "humidity": 40,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 73,
+    "id": "Loralai",
+    "cloud": 8,
+    "humidity": 20,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Astore",
+    "cloud": 20,
+    "humidity": 22,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Bannu",
+    "cloud": 52,
+    "humidity": 23,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Chitral",
+    "cloud": 90,
+    "humidity": 60,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Dadu",
+    "cloud": 27,
+    "humidity": 95,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Eagle",
+    "cloud": 37,
+    "humidity": 54,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Fateh",
+    "cloud": 23,
+    "humidity": 75,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Gul",
+    "cloud": 75,
+    "humidity": 74,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Haro",
+    "cloud": 30,
+    "humidity": 57,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Indus",
+    "cloud": 34,
+    "humidity": 40,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Jhelum",
+    "cloud": 42,
+    "humidity": 59,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 74,
+    "id": "Kaghan",
+    "cloud": 40,
+    "humidity": 95,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 74,
+    "id": "Loralai",
+    "cloud": 15,
+    "humidity": 62,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Astore",
+    "cloud": 70,
+    "humidity": 73,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Bannu",
+    "cloud": 51,
+    "humidity": 42,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Chitral",
+    "cloud": 34,
+    "humidity": 81,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Dadu",
+    "cloud": 23,
+    "humidity": 72,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Eagle",
+    "cloud": 52,
+    "humidity": 78,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Fateh",
+    "cloud": 62,
+    "humidity": 51,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Gul",
+    "cloud": 46,
+    "humidity": 79,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 75,
+    "id": "Haro",
+    "cloud": 61,
+    "humidity": 42,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 75,
+    "id": "Indus",
+    "cloud": 48,
+    "humidity": 72,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Jhelum",
+    "cloud": 40,
+    "humidity": 68,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 75,
+    "id": "Kaghan",
+    "cloud": 83,
+    "humidity": 15,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 75,
+    "id": "Loralai",
+    "cloud": 13,
+    "humidity": 29,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 76,
+    "id": "Astore",
+    "cloud": 70,
+    "humidity": 37,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Bannu",
+    "cloud": 30,
+    "humidity": 47,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 76,
+    "id": "Chitral",
+    "cloud": 90,
+    "humidity": 86,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Dadu",
+    "cloud": 29,
+    "humidity": 60,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 76,
+    "id": "Eagle",
+    "cloud": 27,
+    "humidity": 43,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Fateh",
+    "cloud": 94,
+    "humidity": 73,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Gul",
+    "cloud": 66,
+    "humidity": 41,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Haro",
+    "cloud": 89,
+    "humidity": 24,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Indus",
+    "cloud": 9,
+    "humidity": 37,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 76,
+    "id": "Jhelum",
+    "cloud": 34,
+    "humidity": 53,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 76,
+    "id": "Kaghan",
+    "cloud": 95,
+    "humidity": 45,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 76,
+    "id": "Loralai",
+    "cloud": 3,
+    "humidity": 62,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 77,
+    "id": "Astore",
+    "cloud": 45,
+    "humidity": 22,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Bannu",
+    "cloud": 92,
+    "humidity": 35,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 77,
+    "id": "Chitral",
+    "cloud": 7,
+    "humidity": 11,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Dadu",
+    "cloud": 61,
+    "humidity": 10,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 77,
+    "id": "Eagle",
+    "cloud": 5,
+    "humidity": 44,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Fateh",
+    "cloud": 57,
+    "humidity": 56,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Gul",
+    "cloud": 8,
+    "humidity": 48,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Haro",
+    "cloud": 28,
+    "humidity": 86,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Indus",
+    "cloud": 14,
+    "humidity": 85,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 77,
+    "id": "Jhelum",
+    "cloud": 61,
+    "humidity": 50,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 77,
+    "id": "Kaghan",
+    "cloud": 88,
+    "humidity": 63,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 77,
+    "id": "Loralai",
+    "cloud": 39,
+    "humidity": 81,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Astore",
+    "cloud": 43,
+    "humidity": 48,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 78,
+    "id": "Bannu",
+    "cloud": 24,
+    "humidity": 76,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 78,
+    "id": "Chitral",
+    "cloud": 67,
+    "humidity": 69,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 78,
+    "id": "Dadu",
+    "cloud": 6,
+    "humidity": 69,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Eagle",
+    "cloud": 69,
+    "humidity": 68,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Fateh",
+    "cloud": 85,
+    "humidity": 53,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 78,
+    "id": "Gul",
+    "cloud": 30,
+    "humidity": 55,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Haro",
+    "cloud": 82,
+    "humidity": 30,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Indus",
+    "cloud": 26,
+    "humidity": 54,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Jhelum",
+    "cloud": 25,
+    "humidity": 17,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 78,
+    "id": "Kaghan",
+    "cloud": 77,
+    "humidity": 51,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 78,
+    "id": "Loralai",
+    "cloud": 70,
+    "humidity": 70,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Astore",
+    "cloud": 19,
+    "humidity": 10,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Bannu",
+    "cloud": 2,
+    "humidity": 18,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Chitral",
+    "cloud": 76,
+    "humidity": 27,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Dadu",
+    "cloud": 80,
+    "humidity": 97,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Eagle",
+    "cloud": 30,
+    "humidity": 61,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Fateh",
+    "cloud": 79,
+    "humidity": 96,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Gul",
+    "cloud": 88,
+    "humidity": 78,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Haro",
+    "cloud": 20,
+    "humidity": 21,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Indus",
+    "cloud": 20,
+    "humidity": 64,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Jhelum",
+    "cloud": 72,
+    "humidity": 31,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 79,
+    "id": "Kaghan",
+    "cloud": 0,
+    "humidity": 13,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 79,
+    "id": "Loralai",
+    "cloud": 75,
+    "humidity": 69,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Astore",
+    "cloud": 59,
+    "humidity": 37,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 80,
+    "id": "Bannu",
+    "cloud": 13,
+    "humidity": 71,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 15,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Dadu",
+    "cloud": 50,
+    "humidity": 46,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Eagle",
+    "cloud": 55,
+    "humidity": 37,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Fateh",
+    "cloud": 56,
+    "humidity": 20,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Gul",
+    "cloud": 49,
+    "humidity": 25,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 80,
+    "id": "Haro",
+    "cloud": 25,
+    "humidity": 63,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Indus",
+    "cloud": 6,
+    "humidity": 82,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 80,
+    "id": "Jhelum",
+    "cloud": 1,
+    "humidity": 41,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 80,
+    "id": "Kaghan",
+    "cloud": 44,
+    "humidity": 28,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 80,
+    "id": "Loralai",
+    "cloud": 53,
+    "humidity": 58,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 81,
+    "id": "Astore",
+    "cloud": 60,
+    "humidity": 66,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 81,
+    "id": "Bannu",
+    "cloud": 41,
+    "humidity": 17,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Chitral",
+    "cloud": 91,
+    "humidity": 37,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 81,
+    "id": "Dadu",
+    "cloud": 4,
+    "humidity": 57,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Eagle",
+    "cloud": 31,
+    "humidity": 39,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Fateh",
+    "cloud": 28,
+    "humidity": 86,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Gul",
+    "cloud": 18,
+    "humidity": 80,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Haro",
+    "cloud": 21,
+    "humidity": 52,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Indus",
+    "cloud": 67,
+    "humidity": 82,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 81,
+    "id": "Jhelum",
+    "cloud": 23,
+    "humidity": 32,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 81,
+    "id": "Kaghan",
+    "cloud": 46,
+    "humidity": 72,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 81,
+    "id": "Loralai",
+    "cloud": 42,
+    "humidity": 25,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 82,
+    "id": "Astore",
+    "cloud": 4,
+    "humidity": 65,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 82,
+    "id": "Bannu",
+    "cloud": 95,
+    "humidity": 68,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Chitral",
+    "cloud": 78,
+    "humidity": 94,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Dadu",
+    "cloud": 94,
+    "humidity": 82,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Eagle",
+    "cloud": 44,
+    "humidity": 23,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 82,
+    "id": "Fateh",
+    "cloud": 81,
+    "humidity": 14,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Gul",
+    "cloud": 19,
+    "humidity": 91,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 82,
+    "id": "Haro",
+    "cloud": 86,
+    "humidity": 58,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Indus",
+    "cloud": 53,
+    "humidity": 16,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 82,
+    "id": "Jhelum",
+    "cloud": 73,
+    "humidity": 67,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Kaghan",
+    "cloud": 72,
+    "humidity": 79,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 82,
+    "id": "Loralai",
+    "cloud": 32,
+    "humidity": 97,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Astore",
+    "cloud": 39,
+    "humidity": 53,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Bannu",
+    "cloud": 6,
+    "humidity": 17,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Chitral",
+    "cloud": 73,
+    "humidity": 29,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 83,
+    "id": "Dadu",
+    "cloud": 7,
+    "humidity": 19,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 83,
+    "id": "Eagle",
+    "cloud": 64,
+    "humidity": 85,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Fateh",
+    "cloud": 39,
+    "humidity": 67,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 83,
+    "id": "Gul",
+    "cloud": 23,
+    "humidity": 50,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Haro",
+    "cloud": 58,
+    "humidity": 60,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 83,
+    "id": "Indus",
+    "cloud": 37,
+    "humidity": 10,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Jhelum",
+    "cloud": 25,
+    "humidity": 41,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 83,
+    "id": "Kaghan",
+    "cloud": 94,
+    "humidity": 53,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 83,
+    "id": "Loralai",
+    "cloud": 13,
+    "humidity": 13,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Astore",
+    "cloud": 29,
+    "humidity": 59,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Bannu",
+    "cloud": 21,
+    "humidity": 75,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Chitral",
+    "cloud": 79,
+    "humidity": 86,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 84,
+    "id": "Dadu",
+    "cloud": 4,
+    "humidity": 54,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Eagle",
+    "cloud": 7,
+    "humidity": 90,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Fateh",
+    "cloud": 62,
+    "humidity": 64,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 84,
+    "id": "Gul",
+    "cloud": 30,
+    "humidity": 25,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Haro",
+    "cloud": 83,
+    "humidity": 50,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Indus",
+    "cloud": 20,
+    "humidity": 81,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 84,
+    "id": "Jhelum",
+    "cloud": 4,
+    "humidity": 51,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 84,
+    "id": "Kaghan",
+    "cloud": 52,
+    "humidity": 23,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 84,
+    "id": "Loralai",
+    "cloud": 79,
+    "humidity": 69,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 85,
+    "id": "Astore",
+    "cloud": 72,
+    "humidity": 66,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Bannu",
+    "cloud": 96,
+    "humidity": 22,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Chitral",
+    "cloud": 59,
+    "humidity": 24,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Dadu",
+    "cloud": 57,
+    "humidity": 15,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Eagle",
+    "cloud": 18,
+    "humidity": 73,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Fateh",
+    "cloud": 53,
+    "humidity": 93,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Gul",
+    "cloud": 47,
+    "humidity": 13,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Haro",
+    "cloud": 3,
+    "humidity": 24,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 85,
+    "id": "Indus",
+    "cloud": 65,
+    "humidity": 23,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 85,
+    "id": "Jhelum",
+    "cloud": 2,
+    "humidity": 51,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 85,
+    "id": "Kaghan",
+    "cloud": 15,
+    "humidity": 82,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 85,
+    "id": "Loralai",
+    "cloud": 11,
+    "humidity": 41,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Astore",
+    "cloud": 73,
+    "humidity": 12,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Bannu",
+    "cloud": 95,
+    "humidity": 25,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 86,
+    "id": "Chitral",
+    "cloud": 98,
+    "humidity": 46,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Dadu",
+    "cloud": 88,
+    "humidity": 99,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 86,
+    "id": "Eagle",
+    "cloud": 44,
+    "humidity": 13,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 86,
+    "id": "Fateh",
+    "cloud": 40,
+    "humidity": 54,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Gul",
+    "cloud": 19,
+    "humidity": 13,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Haro",
+    "cloud": 73,
+    "humidity": 50,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Indus",
+    "cloud": 41,
+    "humidity": 27,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 86,
+    "id": "Jhelum",
+    "cloud": 71,
+    "humidity": 58,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 86,
+    "id": "Kaghan",
+    "cloud": 50,
+    "humidity": 97,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 86,
+    "id": "Loralai",
+    "cloud": 43,
+    "humidity": 86,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 87,
+    "id": "Astore",
+    "cloud": 32,
+    "humidity": 37,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 87,
+    "id": "Bannu",
+    "cloud": 54,
+    "humidity": 42,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Chitral",
+    "cloud": 48,
+    "humidity": 83,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Dadu",
+    "cloud": 63,
+    "humidity": 59,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Eagle",
+    "cloud": 5,
+    "humidity": 88,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Fateh",
+    "cloud": 72,
+    "humidity": 42,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 87,
+    "id": "Gul",
+    "cloud": 51,
+    "humidity": 39,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Haro",
+    "cloud": 12,
+    "humidity": 88,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Indus",
+    "cloud": 72,
+    "humidity": 96,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 87,
+    "id": "Jhelum",
+    "cloud": 6,
+    "humidity": 24,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 87,
+    "id": "Kaghan",
+    "cloud": 67,
+    "humidity": 41,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 87,
+    "id": "Loralai",
+    "cloud": 94,
+    "humidity": 24,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 88,
+    "id": "Astore",
+    "cloud": 9,
+    "humidity": 27,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Bannu",
+    "cloud": 0,
+    "humidity": 47,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 88,
+    "id": "Chitral",
+    "cloud": 81,
+    "humidity": 81,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Dadu",
+    "cloud": 79,
+    "humidity": 41,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Eagle",
+    "cloud": 63,
+    "humidity": 25,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 88,
+    "id": "Fateh",
+    "cloud": 48,
+    "humidity": 38,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Gul",
+    "cloud": 53,
+    "humidity": 67,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Haro",
+    "cloud": 40,
+    "humidity": 72,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Indus",
+    "cloud": 85,
+    "humidity": 81,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 88,
+    "id": "Jhelum",
+    "cloud": 33,
+    "humidity": 90,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 88,
+    "id": "Kaghan",
+    "cloud": 95,
+    "humidity": 43,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 88,
+    "id": "Loralai",
+    "cloud": 38,
+    "humidity": 34,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Astore",
+    "cloud": 69,
+    "humidity": 80,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 89,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 74,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 89,
+    "id": "Chitral",
+    "cloud": 40,
+    "humidity": 10,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 89,
+    "id": "Dadu",
+    "cloud": 70,
+    "humidity": 32,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 89,
+    "id": "Eagle",
+    "cloud": 0,
+    "humidity": 26,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Fateh",
+    "cloud": 7,
+    "humidity": 66,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Gul",
+    "cloud": 4,
+    "humidity": 32,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Haro",
+    "cloud": 68,
+    "humidity": 27,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Indus",
+    "cloud": 95,
+    "humidity": 39,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 89,
+    "id": "Jhelum",
+    "cloud": 46,
+    "humidity": 93,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Kaghan",
+    "cloud": 77,
+    "humidity": 35,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 89,
+    "id": "Loralai",
+    "cloud": 43,
+    "humidity": 70,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 90,
+    "id": "Astore",
+    "cloud": 43,
+    "humidity": 32,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 90,
+    "id": "Bannu",
+    "cloud": 52,
+    "humidity": 74,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 90,
+    "id": "Chitral",
+    "cloud": 2,
+    "humidity": 98,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Dadu",
+    "cloud": 35,
+    "humidity": 30,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 90,
+    "id": "Eagle",
+    "cloud": 29,
+    "humidity": 25,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Fateh",
+    "cloud": 29,
+    "humidity": 64,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Gul",
+    "cloud": 70,
+    "humidity": 58,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 90,
+    "id": "Haro",
+    "cloud": 11,
+    "humidity": 28,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Indus",
+    "cloud": 3,
+    "humidity": 72,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Jhelum",
+    "cloud": 39,
+    "humidity": 22,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Kaghan",
+    "cloud": 58,
+    "humidity": 20,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 90,
+    "id": "Loralai",
+    "cloud": 35,
+    "humidity": 50,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 91,
+    "id": "Astore",
+    "cloud": 54,
+    "humidity": 12,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Bannu",
+    "cloud": 10,
+    "humidity": 99,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 91,
+    "id": "Chitral",
+    "cloud": 38,
+    "humidity": 82,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Dadu",
+    "cloud": 69,
+    "humidity": 88,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Eagle",
+    "cloud": 21,
+    "humidity": 82,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 91,
+    "id": "Fateh",
+    "cloud": 91,
+    "humidity": 82,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Gul",
+    "cloud": 57,
+    "humidity": 49,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Haro",
+    "cloud": 68,
+    "humidity": 70,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Indus",
+    "cloud": 57,
+    "humidity": 15,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 91,
+    "id": "Jhelum",
+    "cloud": 93,
+    "humidity": 40,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 91,
+    "id": "Kaghan",
+    "cloud": 9,
+    "humidity": 47,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 91,
+    "id": "Loralai",
+    "cloud": 97,
+    "humidity": 20,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Astore",
+    "cloud": 78,
+    "humidity": 42,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 92,
+    "id": "Bannu",
+    "cloud": 86,
+    "humidity": 53,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Chitral",
+    "cloud": 58,
+    "humidity": 20,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Dadu",
+    "cloud": 3,
+    "humidity": 44,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 92,
+    "id": "Eagle",
+    "cloud": 56,
+    "humidity": 13,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Fateh",
+    "cloud": 21,
+    "humidity": 70,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Gul",
+    "cloud": 63,
+    "humidity": 52,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Haro",
+    "cloud": 69,
+    "humidity": 99,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Indus",
+    "cloud": 40,
+    "humidity": 48,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Jhelum",
+    "cloud": 8,
+    "humidity": 85,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 92,
+    "id": "Kaghan",
+    "cloud": 86,
+    "humidity": 23,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 92,
+    "id": "Loralai",
+    "cloud": 67,
+    "humidity": 10,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Astore",
+    "cloud": 51,
+    "humidity": 94,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Bannu",
+    "cloud": 63,
+    "humidity": 96,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Chitral",
+    "cloud": 97,
+    "humidity": 25,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Dadu",
+    "cloud": 11,
+    "humidity": 16,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 93,
+    "id": "Eagle",
+    "cloud": 54,
+    "humidity": 44,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 93,
+    "id": "Fateh",
+    "cloud": 56,
+    "humidity": 94,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Gul",
+    "cloud": 70,
+    "humidity": 63,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Haro",
+    "cloud": 89,
+    "humidity": 54,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 93,
+    "id": "Indus",
+    "cloud": 3,
+    "humidity": 67,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 93,
+    "id": "Jhelum",
+    "cloud": 0,
+    "humidity": 60,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 93,
+    "id": "Kaghan",
+    "cloud": 9,
+    "humidity": 74,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 93,
+    "id": "Loralai",
+    "cloud": 6,
+    "humidity": 51,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Astore",
+    "cloud": 71,
+    "humidity": 74,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Bannu",
+    "cloud": 12,
+    "humidity": 95,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Chitral",
+    "cloud": 77,
+    "humidity": 12,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 94,
+    "id": "Dadu",
+    "cloud": 89,
+    "humidity": 89,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 94,
+    "id": "Eagle",
+    "cloud": 23,
+    "humidity": 18,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Fateh",
+    "cloud": 39,
+    "humidity": 91,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Gul",
+    "cloud": 15,
+    "humidity": 97,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Haro",
+    "cloud": 48,
+    "humidity": 19,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Indus",
+    "cloud": 18,
+    "humidity": 10,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Jhelum",
+    "cloud": 51,
+    "humidity": 56,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 94,
+    "id": "Kaghan",
+    "cloud": 17,
+    "humidity": 63,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 94,
+    "id": "Loralai",
+    "cloud": 43,
+    "humidity": 86,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 95,
+    "id": "Astore",
+    "cloud": 48,
+    "humidity": 72,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Bannu",
+    "cloud": 32,
+    "humidity": 73,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Chitral",
+    "cloud": 1,
+    "humidity": 54,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Dadu",
+    "cloud": 45,
+    "humidity": 53,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 95,
+    "id": "Eagle",
+    "cloud": 44,
+    "humidity": 40,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Fateh",
+    "cloud": 87,
+    "humidity": 63,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 95,
+    "id": "Gul",
+    "cloud": 40,
+    "humidity": 22,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 95,
+    "id": "Haro",
+    "cloud": 34,
+    "humidity": 48,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Indus",
+    "cloud": 87,
+    "humidity": 94,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 95,
+    "id": "Jhelum",
+    "cloud": 18,
+    "humidity": 62,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Kaghan",
+    "cloud": 1,
+    "humidity": 72,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 95,
+    "id": "Loralai",
+    "cloud": 16,
+    "humidity": 15,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Astore",
+    "cloud": 55,
+    "humidity": 85,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 96,
+    "id": "Bannu",
+    "cloud": 76,
+    "humidity": 65,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 96,
+    "id": "Chitral",
+    "cloud": 2,
+    "humidity": 90,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 96,
+    "id": "Dadu",
+    "cloud": 66,
+    "humidity": 40,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 96,
+    "id": "Eagle",
+    "cloud": 27,
+    "humidity": 25,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Fateh",
+    "cloud": 34,
+    "humidity": 43,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Gul",
+    "cloud": 91,
+    "humidity": 41,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 96,
+    "id": "Haro",
+    "cloud": 10,
+    "humidity": 25,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Indus",
+    "cloud": 23,
+    "humidity": 58,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Jhelum",
+    "cloud": 15,
+    "humidity": 71,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Kaghan",
+    "cloud": 17,
+    "humidity": 54,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 96,
+    "id": "Loralai",
+    "cloud": 94,
+    "humidity": 67,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Astore",
+    "cloud": 33,
+    "humidity": 82,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Bannu",
+    "cloud": 74,
+    "humidity": 17,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 20,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Dadu",
+    "cloud": 13,
+    "humidity": 64,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Eagle",
+    "cloud": 81,
+    "humidity": 92,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Fateh",
+    "cloud": 60,
+    "humidity": 47,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Gul",
+    "cloud": 16,
+    "humidity": 58,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Haro",
+    "cloud": 35,
+    "humidity": 77,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Indus",
+    "cloud": 90,
+    "humidity": 22,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 97,
+    "id": "Jhelum",
+    "cloud": 81,
+    "humidity": 42,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Kaghan",
+    "cloud": 56,
+    "humidity": 73,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 97,
+    "id": "Loralai",
+    "cloud": 68,
+    "humidity": 60,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Astore",
+    "cloud": 87,
+    "humidity": 34,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Bannu",
+    "cloud": 98,
+    "humidity": 24,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Chitral",
+    "cloud": 84,
+    "humidity": 12,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Dadu",
+    "cloud": 35,
+    "humidity": 22,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Eagle",
+    "cloud": 60,
+    "humidity": 25,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Fateh",
+    "cloud": 86,
+    "humidity": 28,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Gul",
+    "cloud": 9,
+    "humidity": 96,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Haro",
+    "cloud": 27,
+    "humidity": 10,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Indus",
+    "cloud": 75,
+    "humidity": 28,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Jhelum",
+    "cloud": 61,
+    "humidity": 44,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 98,
+    "id": "Kaghan",
+    "cloud": 34,
+    "humidity": 39,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 98,
+    "id": "Loralai",
+    "cloud": 22,
+    "humidity": 68,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Astore",
+    "cloud": 91,
+    "humidity": 83,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Bannu",
+    "cloud": 89,
+    "humidity": 90,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Chitral",
+    "cloud": 31,
+    "humidity": 72,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Dadu",
+    "cloud": 66,
+    "humidity": 28,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Eagle",
+    "cloud": 97,
+    "humidity": 98,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Fateh",
+    "cloud": 69,
+    "humidity": 28,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Gul",
+    "cloud": 97,
+    "humidity": 76,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Haro",
+    "cloud": 46,
+    "humidity": 89,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Indus",
+    "cloud": 98,
+    "humidity": 55,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Jhelum",
+    "cloud": 57,
+    "humidity": 32,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 99,
+    "id": "Kaghan",
+    "cloud": 90,
+    "humidity": 85,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 99,
+    "id": "Loralai",
+    "cloud": 71,
+    "humidity": 67,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 100,
+    "id": "Astore",
+    "cloud": 8,
+    "humidity": 24,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 100,
+    "id": "Bannu",
+    "cloud": 16,
+    "humidity": 82,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 100,
+    "id": "Chitral",
+    "cloud": 78,
+    "humidity": 61,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 40,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 100,
+    "id": "Eagle",
+    "cloud": 96,
+    "humidity": 65,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Fateh",
+    "cloud": 76,
+    "humidity": 37,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Gul",
+    "cloud": 30,
+    "humidity": 32,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 100,
+    "id": "Haro",
+    "cloud": 88,
+    "humidity": 25,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Indus",
+    "cloud": 39,
+    "humidity": 60,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Jhelum",
+    "cloud": 78,
+    "humidity": 78,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Kaghan",
+    "cloud": 71,
+    "humidity": 88,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 100,
+    "id": "Loralai",
+    "cloud": 29,
+    "humidity": 25,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Astore",
+    "cloud": 78,
+    "humidity": 17,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 101,
+    "id": "Bannu",
+    "cloud": 2,
+    "humidity": 96,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Chitral",
+    "cloud": 61,
+    "humidity": 73,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 101,
+    "id": "Dadu",
+    "cloud": 52,
+    "humidity": 24,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 101,
+    "id": "Eagle",
+    "cloud": 87,
+    "humidity": 79,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 101,
+    "id": "Fateh",
+    "cloud": 6,
+    "humidity": 96,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Gul",
+    "cloud": 70,
+    "humidity": 67,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 101,
+    "id": "Haro",
+    "cloud": 21,
+    "humidity": 33,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Indus",
+    "cloud": 13,
+    "humidity": 72,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Jhelum",
+    "cloud": 21,
+    "humidity": 66,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Kaghan",
+    "cloud": 29,
+    "humidity": 29,
+    "wind": 22,
+    "usable": 1
+  },
+  {
+    "night": 101,
+    "id": "Loralai",
+    "cloud": 27,
+    "humidity": 65,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 102,
+    "id": "Astore",
+    "cloud": 49,
+    "humidity": 31,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 102,
+    "id": "Bannu",
+    "cloud": 47,
+    "humidity": 51,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Chitral",
+    "cloud": 45,
+    "humidity": 34,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Dadu",
+    "cloud": 78,
+    "humidity": 52,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Eagle",
+    "cloud": 17,
+    "humidity": 41,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 102,
+    "id": "Fateh",
+    "cloud": 23,
+    "humidity": 12,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 102,
+    "id": "Gul",
+    "cloud": 80,
+    "humidity": 61,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Haro",
+    "cloud": 10,
+    "humidity": 98,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Indus",
+    "cloud": 58,
+    "humidity": 87,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 102,
+    "id": "Jhelum",
+    "cloud": 36,
+    "humidity": 71,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Kaghan",
+    "cloud": 87,
+    "humidity": 77,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 102,
+    "id": "Loralai",
+    "cloud": 47,
+    "humidity": 99,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 103,
+    "id": "Astore",
+    "cloud": 96,
+    "humidity": 58,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Bannu",
+    "cloud": 60,
+    "humidity": 41,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Chitral",
+    "cloud": 53,
+    "humidity": 70,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Dadu",
+    "cloud": 16,
+    "humidity": 55,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 103,
+    "id": "Eagle",
+    "cloud": 66,
+    "humidity": 99,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Fateh",
+    "cloud": 63,
+    "humidity": 14,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 103,
+    "id": "Gul",
+    "cloud": 66,
+    "humidity": 23,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Haro",
+    "cloud": 32,
+    "humidity": 33,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 103,
+    "id": "Indus",
+    "cloud": 96,
+    "humidity": 56,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Jhelum",
+    "cloud": 44,
+    "humidity": 71,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 103,
+    "id": "Kaghan",
+    "cloud": 16,
+    "humidity": 87,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 103,
+    "id": "Loralai",
+    "cloud": 85,
+    "humidity": 78,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Astore",
+    "cloud": 87,
+    "humidity": 95,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Bannu",
+    "cloud": 99,
+    "humidity": 49,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Chitral",
+    "cloud": 39,
+    "humidity": 14,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 104,
+    "id": "Dadu",
+    "cloud": 24,
+    "humidity": 12,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Eagle",
+    "cloud": 67,
+    "humidity": 76,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Fateh",
+    "cloud": 72,
+    "humidity": 46,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Gul",
+    "cloud": 61,
+    "humidity": 38,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 104,
+    "id": "Haro",
+    "cloud": 27,
+    "humidity": 19,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 104,
+    "id": "Indus",
+    "cloud": 5,
+    "humidity": 38,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 104,
+    "id": "Jhelum",
+    "cloud": 35,
+    "humidity": 68,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 104,
+    "id": "Kaghan",
+    "cloud": 27,
+    "humidity": 65,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 104,
+    "id": "Loralai",
+    "cloud": 79,
+    "humidity": 88,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Astore",
+    "cloud": 27,
+    "humidity": 90,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 105,
+    "id": "Bannu",
+    "cloud": 31,
+    "humidity": 80,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Chitral",
+    "cloud": 47,
+    "humidity": 50,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Dadu",
+    "cloud": 37,
+    "humidity": 40,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 105,
+    "id": "Eagle",
+    "cloud": 31,
+    "humidity": 56,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Fateh",
+    "cloud": 83,
+    "humidity": 30,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Gul",
+    "cloud": 26,
+    "humidity": 11,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 105,
+    "id": "Haro",
+    "cloud": 50,
+    "humidity": 18,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Indus",
+    "cloud": 66,
+    "humidity": 28,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Jhelum",
+    "cloud": 53,
+    "humidity": 26,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Kaghan",
+    "cloud": 56,
+    "humidity": 76,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 105,
+    "id": "Loralai",
+    "cloud": 32,
+    "humidity": 68,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Astore",
+    "cloud": 22,
+    "humidity": 88,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 106,
+    "id": "Bannu",
+    "cloud": 81,
+    "humidity": 22,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Chitral",
+    "cloud": 55,
+    "humidity": 17,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Dadu",
+    "cloud": 26,
+    "humidity": 17,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 106,
+    "id": "Eagle",
+    "cloud": 54,
+    "humidity": 76,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Fateh",
+    "cloud": 53,
+    "humidity": 42,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 106,
+    "id": "Gul",
+    "cloud": 15,
+    "humidity": 44,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Haro",
+    "cloud": 57,
+    "humidity": 92,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Indus",
+    "cloud": 41,
+    "humidity": 79,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 106,
+    "id": "Jhelum",
+    "cloud": 12,
+    "humidity": 36,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 106,
+    "id": "Kaghan",
+    "cloud": 16,
+    "humidity": 11,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 106,
+    "id": "Loralai",
+    "cloud": 61,
+    "humidity": 52,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 107,
+    "id": "Astore",
+    "cloud": 45,
+    "humidity": 27,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Bannu",
+    "cloud": 38,
+    "humidity": 48,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Chitral",
+    "cloud": 7,
+    "humidity": 48,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Dadu",
+    "cloud": 33,
+    "humidity": 35,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 107,
+    "id": "Eagle",
+    "cloud": 88,
+    "humidity": 81,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 107,
+    "id": "Fateh",
+    "cloud": 53,
+    "humidity": 16,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 107,
+    "id": "Gul",
+    "cloud": 63,
+    "humidity": 23,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Haro",
+    "cloud": 49,
+    "humidity": 86,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Indus",
+    "cloud": 21,
+    "humidity": 98,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 107,
+    "id": "Jhelum",
+    "cloud": 24,
+    "humidity": 32,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Kaghan",
+    "cloud": 40,
+    "humidity": 39,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 107,
+    "id": "Loralai",
+    "cloud": 11,
+    "humidity": 55,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Astore",
+    "cloud": 0,
+    "humidity": 37,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 108,
+    "id": "Bannu",
+    "cloud": 79,
+    "humidity": 35,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 108,
+    "id": "Chitral",
+    "cloud": 96,
+    "humidity": 81,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Dadu",
+    "cloud": 82,
+    "humidity": 58,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Eagle",
+    "cloud": 27,
+    "humidity": 51,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 108,
+    "id": "Fateh",
+    "cloud": 45,
+    "humidity": 77,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 108,
+    "id": "Gul",
+    "cloud": 7,
+    "humidity": 84,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Haro",
+    "cloud": 75,
+    "humidity": 51,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Indus",
+    "cloud": 33,
+    "humidity": 13,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Jhelum",
+    "cloud": 59,
+    "humidity": 11,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Kaghan",
+    "cloud": 49,
+    "humidity": 49,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 108,
+    "id": "Loralai",
+    "cloud": 63,
+    "humidity": 99,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Astore",
+    "cloud": 5,
+    "humidity": 45,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 109,
+    "id": "Bannu",
+    "cloud": 67,
+    "humidity": 52,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Chitral",
+    "cloud": 75,
+    "humidity": 74,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Dadu",
+    "cloud": 70,
+    "humidity": 96,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Eagle",
+    "cloud": 74,
+    "humidity": 82,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Fateh",
+    "cloud": 20,
+    "humidity": 31,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 109,
+    "id": "Gul",
+    "cloud": 4,
+    "humidity": 85,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 109,
+    "id": "Haro",
+    "cloud": 28,
+    "humidity": 16,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Indus",
+    "cloud": 38,
+    "humidity": 79,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Jhelum",
+    "cloud": 25,
+    "humidity": 80,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 109,
+    "id": "Kaghan",
+    "cloud": 62,
+    "humidity": 57,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 109,
+    "id": "Loralai",
+    "cloud": 79,
+    "humidity": 68,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Astore",
+    "cloud": 21,
+    "humidity": 89,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Bannu",
+    "cloud": 39,
+    "humidity": 83,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 110,
+    "id": "Chitral",
+    "cloud": 39,
+    "humidity": 40,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Dadu",
+    "cloud": 30,
+    "humidity": 30,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 110,
+    "id": "Eagle",
+    "cloud": 53,
+    "humidity": 18,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Fateh",
+    "cloud": 11,
+    "humidity": 59,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 110,
+    "id": "Gul",
+    "cloud": 59,
+    "humidity": 60,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Haro",
+    "cloud": 46,
+    "humidity": 22,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Indus",
+    "cloud": 48,
+    "humidity": 96,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Jhelum",
+    "cloud": 50,
+    "humidity": 52,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 110,
+    "id": "Kaghan",
+    "cloud": 81,
+    "humidity": 50,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 110,
+    "id": "Loralai",
+    "cloud": 84,
+    "humidity": 21,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Astore",
+    "cloud": 59,
+    "humidity": 14,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Bannu",
+    "cloud": 28,
+    "humidity": 73,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Chitral",
+    "cloud": 55,
+    "humidity": 63,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Dadu",
+    "cloud": 1,
+    "humidity": 15,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 111,
+    "id": "Eagle",
+    "cloud": 37,
+    "humidity": 76,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Fateh",
+    "cloud": 90,
+    "humidity": 77,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Gul",
+    "cloud": 99,
+    "humidity": 18,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Haro",
+    "cloud": 7,
+    "humidity": 50,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 111,
+    "id": "Indus",
+    "cloud": 76,
+    "humidity": 18,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 111,
+    "id": "Jhelum",
+    "cloud": 50,
+    "humidity": 89,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 111,
+    "id": "Kaghan",
+    "cloud": 7,
+    "humidity": 89,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 111,
+    "id": "Loralai",
+    "cloud": 89,
+    "humidity": 91,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 112,
+    "id": "Astore",
+    "cloud": 26,
+    "humidity": 25,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Bannu",
+    "cloud": 57,
+    "humidity": 64,
+    "wind": 22,
+    "usable": 0
+  },
+  {
+    "night": 112,
+    "id": "Chitral",
+    "cloud": 42,
+    "humidity": 90,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 112,
+    "id": "Dadu",
+    "cloud": 3,
+    "humidity": 99,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Eagle",
+    "cloud": 14,
+    "humidity": 10,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Fateh",
+    "cloud": 62,
+    "humidity": 49,
+    "wind": 1,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Gul",
+    "cloud": 24,
+    "humidity": 58,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Haro",
+    "cloud": 29,
+    "humidity": 44,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Indus",
+    "cloud": 73,
+    "humidity": 99,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 112,
+    "id": "Jhelum",
+    "cloud": 18,
+    "humidity": 14,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Kaghan",
+    "cloud": 32,
+    "humidity": 31,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 112,
+    "id": "Loralai",
+    "cloud": 78,
+    "humidity": 60,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 113,
+    "id": "Astore",
+    "cloud": 23,
+    "humidity": 98,
+    "wind": 13,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Bannu",
+    "cloud": 42,
+    "humidity": 23,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 113,
+    "id": "Chitral",
+    "cloud": 31,
+    "humidity": 96,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Dadu",
+    "cloud": 92,
+    "humidity": 33,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Eagle",
+    "cloud": 23,
+    "humidity": 16,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 113,
+    "id": "Fateh",
+    "cloud": 52,
+    "humidity": 19,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Gul",
+    "cloud": 39,
+    "humidity": 25,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Haro",
+    "cloud": 10,
+    "humidity": 15,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 113,
+    "id": "Indus",
+    "cloud": 95,
+    "humidity": 98,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Jhelum",
+    "cloud": 20,
+    "humidity": 83,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 113,
+    "id": "Kaghan",
+    "cloud": 90,
+    "humidity": 50,
+    "wind": 9,
+    "usable": 0
+  },
+  {
+    "night": 113,
+    "id": "Loralai",
+    "cloud": 82,
+    "humidity": 92,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Astore",
+    "cloud": 24,
+    "humidity": 88,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Bannu",
+    "cloud": 13,
+    "humidity": 27,
+    "wind": 5,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Chitral",
+    "cloud": 53,
+    "humidity": 23,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Dadu",
+    "cloud": 18,
+    "humidity": 37,
+    "wind": 19,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Eagle",
+    "cloud": 80,
+    "humidity": 16,
+    "wind": 14,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Fateh",
+    "cloud": 76,
+    "humidity": 73,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Gul",
+    "cloud": 28,
+    "humidity": 23,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Haro",
+    "cloud": 3,
+    "humidity": 46,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Indus",
+    "cloud": 74,
+    "humidity": 66,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Jhelum",
+    "cloud": 81,
+    "humidity": 27,
+    "wind": 9,
+    "usable": 1
+  },
+  {
+    "night": 114,
+    "id": "Kaghan",
+    "cloud": 34,
+    "humidity": 65,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 114,
+    "id": "Loralai",
+    "cloud": 24,
+    "humidity": 25,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Astore",
+    "cloud": 19,
+    "humidity": 61,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Bannu",
+    "cloud": 12,
+    "humidity": 56,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Chitral",
+    "cloud": 47,
+    "humidity": 22,
+    "wind": 8,
+    "usable": 0
+  },
+  {
+    "night": 115,
+    "id": "Dadu",
+    "cloud": 32,
+    "humidity": 84,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Eagle",
+    "cloud": 26,
+    "humidity": 20,
+    "wind": 12,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Fateh",
+    "cloud": 86,
+    "humidity": 14,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 115,
+    "id": "Gul",
+    "cloud": 28,
+    "humidity": 62,
+    "wind": 0,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Haro",
+    "cloud": 6,
+    "humidity": 36,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Indus",
+    "cloud": 63,
+    "humidity": 31,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Jhelum",
+    "cloud": 85,
+    "humidity": 11,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 115,
+    "id": "Kaghan",
+    "cloud": 79,
+    "humidity": 21,
+    "wind": 6,
+    "usable": 0
+  },
+  {
+    "night": 115,
+    "id": "Loralai",
+    "cloud": 18,
+    "humidity": 18,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Astore",
+    "cloud": 31,
+    "humidity": 73,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Bannu",
+    "cloud": 69,
+    "humidity": 40,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Chitral",
+    "cloud": 43,
+    "humidity": 49,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Dadu",
+    "cloud": 6,
+    "humidity": 29,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Eagle",
+    "cloud": 71,
+    "humidity": 49,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Fateh",
+    "cloud": 1,
+    "humidity": 51,
+    "wind": 24,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Gul",
+    "cloud": 80,
+    "humidity": 57,
+    "wind": 4,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Haro",
+    "cloud": 14,
+    "humidity": 67,
+    "wind": 5,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Indus",
+    "cloud": 58,
+    "humidity": 40,
+    "wind": 2,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Jhelum",
+    "cloud": 33,
+    "humidity": 43,
+    "wind": 17,
+    "usable": 1
+  },
+  {
+    "night": 116,
+    "id": "Kaghan",
+    "cloud": 88,
+    "humidity": 88,
+    "wind": 25,
+    "usable": 0
+  },
+  {
+    "night": 116,
+    "id": "Loralai",
+    "cloud": 60,
+    "humidity": 31,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Astore",
+    "cloud": 61,
+    "humidity": 32,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Bannu",
+    "cloud": 63,
+    "humidity": 24,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Chitral",
+    "cloud": 82,
+    "humidity": 59,
+    "wind": 7,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Dadu",
+    "cloud": 65,
+    "humidity": 49,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 117,
+    "id": "Eagle",
+    "cloud": 10,
+    "humidity": 18,
+    "wind": 3,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Fateh",
+    "cloud": 31,
+    "humidity": 96,
+    "wind": 1,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Gul",
+    "cloud": 40,
+    "humidity": 98,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Haro",
+    "cloud": 7,
+    "humidity": 15,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 117,
+    "id": "Indus",
+    "cloud": 80,
+    "humidity": 97,
+    "wind": 12,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Jhelum",
+    "cloud": 54,
+    "humidity": 14,
+    "wind": 19,
+    "usable": 0
+  },
+  {
+    "night": 117,
+    "id": "Kaghan",
+    "cloud": 21,
+    "humidity": 67,
+    "wind": 7,
+    "usable": 1
+  },
+  {
+    "night": 117,
+    "id": "Loralai",
+    "cloud": 55,
+    "humidity": 10,
+    "wind": 2,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Astore",
+    "cloud": 19,
+    "humidity": 78,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 118,
+    "id": "Bannu",
+    "cloud": 27,
+    "humidity": 30,
+    "wind": 20,
+    "usable": 1
+  },
+  {
+    "night": 118,
+    "id": "Chitral",
+    "cloud": 74,
+    "humidity": 38,
+    "wind": 24,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Dadu",
+    "cloud": 84,
+    "humidity": 21,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Eagle",
+    "cloud": 4,
+    "humidity": 70,
+    "wind": 11,
+    "usable": 1
+  },
+  {
+    "night": 118,
+    "id": "Fateh",
+    "cloud": 69,
+    "humidity": 63,
+    "wind": 23,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Gul",
+    "cloud": 44,
+    "humidity": 68,
+    "wind": 17,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Haro",
+    "cloud": 42,
+    "humidity": 10,
+    "wind": 0,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Indus",
+    "cloud": 14,
+    "humidity": 68,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Jhelum",
+    "cloud": 57,
+    "humidity": 57,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Kaghan",
+    "cloud": 49,
+    "humidity": 40,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 118,
+    "id": "Loralai",
+    "cloud": 89,
+    "humidity": 51,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 119,
+    "id": "Astore",
+    "cloud": 47,
+    "humidity": 73,
+    "wind": 21,
+    "usable": 0
+  },
+  {
+    "night": 119,
+    "id": "Bannu",
+    "cloud": 8,
+    "humidity": 57,
+    "wind": 16,
+    "usable": 0
+  },
+  {
+    "night": 119,
+    "id": "Chitral",
+    "cloud": 32,
+    "humidity": 64,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Dadu",
+    "cloud": 78,
+    "humidity": 38,
+    "wind": 8,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Eagle",
+    "cloud": 49,
+    "humidity": 80,
+    "wind": 13,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Fateh",
+    "cloud": 64,
+    "humidity": 36,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Gul",
+    "cloud": 0,
+    "humidity": 21,
+    "wind": 6,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Haro",
+    "cloud": 3,
+    "humidity": 80,
+    "wind": 25,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Indus",
+    "cloud": 52,
+    "humidity": 30,
+    "wind": 23,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Jhelum",
+    "cloud": 47,
+    "humidity": 72,
+    "wind": 10,
+    "usable": 0
+  },
+  {
+    "night": 119,
+    "id": "Kaghan",
+    "cloud": 16,
+    "humidity": 48,
+    "wind": 21,
+    "usable": 1
+  },
+  {
+    "night": 119,
+    "id": "Loralai",
+    "cloud": 39,
+    "humidity": 59,
+    "wind": 14,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Astore",
+    "cloud": 28,
+    "humidity": 18,
+    "wind": 16,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Bannu",
+    "cloud": 32,
+    "humidity": 18,
+    "wind": 3,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Chitral",
+    "cloud": 84,
+    "humidity": 51,
+    "wind": 11,
+    "usable": 0
+  },
+  {
+    "night": 120,
+    "id": "Dadu",
+    "cloud": 30,
+    "humidity": 27,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Eagle",
+    "cloud": 56,
+    "humidity": 71,
+    "wind": 20,
+    "usable": 0
+  },
+  {
+    "night": 120,
+    "id": "Fateh",
+    "cloud": 64,
+    "humidity": 25,
+    "wind": 10,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Gul",
+    "cloud": 27,
+    "humidity": 38,
+    "wind": 15,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Haro",
+    "cloud": 14,
+    "humidity": 96,
+    "wind": 18,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Indus",
+    "cloud": 23,
+    "humidity": 34,
+    "wind": 4,
+    "usable": 1
+  },
+  {
+    "night": 120,
+    "id": "Jhelum",
+    "cloud": 51,
+    "humidity": 78,
+    "wind": 15,
+    "usable": 0
+  },
+  {
+    "night": 120,
+    "id": "Kaghan",
+    "cloud": 90,
+    "humidity": 13,
+    "wind": 18,
+    "usable": 0
+  },
+  {
+    "night": 120,
+    "id": "Loralai",
+    "cloud": 2,
+    "humidity": 24,
+    "wind": 15,
+    "usable": 0
+  }
+]

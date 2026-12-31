@@ -1,0 +1,10 @@
+node_modules
+dist
+public
+*.sqlite*
+.env
+.git
+coverage
+*.log
+
+exports/

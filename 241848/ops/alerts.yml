@@ -1,0 +1,29 @@
+groups:
+  - name: umbra-observatory
+    rules:
+      - alert: UmbraReplicaDown
+        expr: count(up{job="umbra"} == 1) < 2
+        for: 15s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Loss of API redundancy (fewer than 2 replicas reachable)"
+          description: "Check docker compose ps and logs for east/west. First response: restart or replace the stopped replica. Recovery: count(up{job='umbra'} == 1) == 2 for 30s."
+
+      - alert: UmbraHighLatencyP95
+        expr: histogram_quantile(0.95, sum by (le) (rate(umbra_http_seconds_bucket[2m]))) > 0.5
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Degraded UX: HTTP p95 latency above 500 ms"
+          description: "Inspect Redis cache hit ratio (umbra_cache_reads_total) and PostgreSQL lock waits. Recovery: p95 <= 0.5s for 2m."
+
+      - alert: UmbraHighErrorRate
+        expr: (sum(rate(umbra_http_seconds_count{status=~"5.."}[2m])) / sum(rate(umbra_http_seconds_count[2m]))) > 0.01
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Degraded UX: HTTP 5xx error rate above 1%"
+          description: "Inspect replica structured logs by X-Request-Id and verify PostgreSQL health. Recovery: 5xx ratio <= 0.01 for 2m."

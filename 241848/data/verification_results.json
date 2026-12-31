@@ -1,0 +1,299 @@
+{
+  "stations": [
+    {
+      "id": "Astore",
+      "zone": "W",
+      "cost": 2,
+      "clock": 40,
+      "clearProb": 0.9286
+    },
+    {
+      "id": "Bannu",
+      "zone": "W",
+      "cost": 3,
+      "clock": -80,
+      "clearProb": 0.8817
+    },
+    {
+      "id": "Chitral",
+      "zone": "C",
+      "cost": 4,
+      "clock": 160,
+      "clearProb": 0.8843
+    },
+    {
+      "id": "Dadu",
+      "zone": "C",
+      "cost": 2,
+      "clock": 0,
+      "clearProb": 0.7907
+    },
+    {
+      "id": "Eagle",
+      "zone": "W",
+      "cost": 5,
+      "clock": -30,
+      "clearProb": 0.9322
+    },
+    {
+      "id": "Fateh",
+      "zone": "E",
+      "cost": 3,
+      "clock": 110,
+      "clearProb": 0.7903
+    },
+    {
+      "id": "Gul",
+      "zone": "C",
+      "cost": 2,
+      "clock": 50,
+      "clearProb": 0.7199
+    },
+    {
+      "id": "Haro",
+      "zone": "E",
+      "cost": 5,
+      "clock": -60,
+      "clearProb": 0.536
+    },
+    {
+      "id": "Indus",
+      "zone": "N",
+      "cost": 4,
+      "clock": 90,
+      "clearProb": 0.3205
+    },
+    {
+      "id": "Jhelum",
+      "zone": "E",
+      "cost": 2,
+      "clock": 100,
+      "clearProb": 0.4262
+    },
+    {
+      "id": "Kaghan",
+      "zone": "N",
+      "cost": 3,
+      "clock": -10,
+      "clearProb": 0.8851
+    },
+    {
+      "id": "Loralai",
+      "zone": "N",
+      "cost": 2,
+      "clock": -70,
+      "clearProb": 0.7136
+    }
+  ],
+  "budget14": {
+    "optimum": {
+      "sites": [
+        "Bannu",
+        "Chitral",
+        "Dadu",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "cost": 14,
+      "score": 0.36843,
+      "examined": 996
+    },
+    "greedy": {
+      "sites": [
+        "Astore",
+        "Chitral",
+        "Eagle",
+        "Kaghan"
+      ],
+      "cost": 14,
+      "score": 0.280499
+    },
+    "threshold70": {
+      "sites": [
+        "Astore",
+        "Chitral",
+        "Eagle",
+        "Kaghan"
+      ],
+      "cost": 14,
+      "score": 0.280499
+    },
+    "excludedSite": "Bannu",
+    "optimumWithoutExcluded": {
+      "sites": [
+        "Chitral",
+        "Dadu",
+        "Gul",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "cost": 13,
+      "score": 0.365174,
+      "examined": 668
+    }
+  },
+  "budget15": {
+    "optimum": {
+      "sites": [
+        "Bannu",
+        "Chitral",
+        "Dadu",
+        "Jhelum",
+        "Kaghan"
+      ],
+      "cost": 14,
+      "score": 0.36843,
+      "examined": 1173
+    },
+    "scoreGainFromExtraCredit": 0
+  },
+  "meridian": {
+    "mid": {
+      "clear": 2,
+      "verdict": "Inconclusive",
+      "sum": 1,
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "p": 0.601428
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "p": 0.327232
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "p": 0.052647
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "p": 0.00783
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "p": 0.006152
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "p": 0.003915
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "p": 0.000795
+        }
+      ]
+    },
+    "final": {
+      "clear": 5,
+      "verdict": "H4",
+      "sum": 1,
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "p": 0.998215
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "p": 0.001527
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "p": 0.000227
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "p": 0.000026
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "p": 0.000003
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "p": 0.000002
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "p": 0
+        }
+      ]
+    },
+    "allCloud": {
+      "clear": 0,
+      "verdict": "Inconclusive",
+      "sum": 1,
+      "ranking": [
+        {
+          "id": "H4",
+          "centre": 0,
+          "radius": 10,
+          "p": 0.22
+        },
+        {
+          "id": "H3",
+          "centre": -2,
+          "radius": 7,
+          "p": 0.18
+        },
+        {
+          "id": "H2",
+          "centre": -5,
+          "radius": 9,
+          "p": 0.16
+        },
+        {
+          "id": "H5",
+          "centre": 2,
+          "radius": 8,
+          "p": 0.14
+        },
+        {
+          "id": "H1",
+          "centre": -7,
+          "radius": 6,
+          "p": 0.12
+        },
+        {
+          "id": "H6",
+          "centre": 6,
+          "radius": 7,
+          "p": 0.11
+        },
+        {
+          "id": "H7",
+          "centre": 8,
+          "radius": 6,
+          "p": 0.07
+        }
+      ]
+    }
+  }
+}

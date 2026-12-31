@@ -1,0 +1,123 @@
+{
+  "info": {
+    "name": "Umbra Observatory API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health check",
+      "request": { "method": "GET", "url": "{{base}}/health" }
+    },
+    {
+      "name": "Sign in",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/login",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { "mode": "raw", "raw": "{\"name\": \"{{role}}\", \"password\": \"{{password}}\"}" }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": ["if (pm.response.code === 201) pm.collectionVariables.set('token', pm.response.json().token);"]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sky catalogue",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/sky",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Model card",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/model",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Plan search",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/search",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Compare policies (+0 / +1 credit)",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/compare?extra=0",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Campaign live state",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/night/{{campaign}}",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Save selection (Draft)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/night/{{campaign}}",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\": \"plan\", \"sites\": [\"Bannu\", \"Dadu\", \"Gul\", \"Jhelum\", \"Kaghan\"], \"key\": \"{{$guid}}\", \"version\": 0}"
+        }
+      }
+    },
+    {
+      "name": "Lock saved plan (Draft -> Live)",
+      "request": {
+        "method": "POST",
+        "url": "{{base}}/api/night/{{campaign}}",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{token}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"action\": \"lock\", \"key\": \"{{$guid}}\", \"version\": 1}"
+        }
+      }
+    },
+    {
+      "name": "Decision journal",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/night/{{campaign}}/events",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    },
+    {
+      "name": "Leave-one-out review",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/api/night/{{campaign}}/review",
+        "header": [{ "key": "Authorization", "value": "Bearer {{token}}" }]
+      }
+    }
+  ],
+  "variable": [
+    { "key": "base", "value": "http://127.0.0.1:3000" },
+    { "key": "role", "value": "director" },
+    { "key": "password", "value": "" },
+    { "key": "campaign", "value": "meridian" },
+    { "key": "token", "value": "" }
+  ]
+}
